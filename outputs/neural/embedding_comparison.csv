@@ -1,0 +1,4 @@
+representation,vectors_count,mean_absolute_delta,max_absolute_delta,rmse,mean_cosine_similarity,min_cosine_similarity,exact_match,numerical_match
+T1,1423,0.0,0.0,0.0,1.0,1.0,True,True
+T2,1423,0.0,0.0,0.0,1.0,1.0,True,True
+T3,1423,0.0,0.0,0.0,1.0,1.0,True,True

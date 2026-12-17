@@ -1,0 +1,19 @@
+# Versions recorded in the supplied research reports (Python 3.12.10).
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+sentence-transformers==6.3.0
+torch==2.15.0
+# Exact versions of remaining direct dependencies are recorded by the local export script.
+matplotlib
+pyarrow
+notebook
+ipython
+ipykernel
+ipywidgets
+openai
+python-dotenv
+pydantic
+requests
+nbformat

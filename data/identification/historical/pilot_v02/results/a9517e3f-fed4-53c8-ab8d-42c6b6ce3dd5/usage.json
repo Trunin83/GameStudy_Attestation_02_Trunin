@@ -1,0 +1,16 @@
+{
+  "actual_model": "deepseek-flash",
+  "elapsed_seconds": 18.718999999997322,
+  "usage": {
+    "completion_tokens": 5911,
+    "completion_tokens_details": null,
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 18308,
+    "prompt_tokens": 18692,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    },
+    "total_tokens": 24603
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "project": "GameStudy",
+  "attestation": 2,
+  "as_of": "2026-12-17",
+  "provenance": "Saved notebook outputs and supplied research reports; not a new experiment",
+  "sample": {
+    "steam_catalog": 84843,
+    "game_profile_rows": 1999,
+    "game_profile_columns": 127,
+    "eda_games": 1906,
+    "ml_games": 1895
+  },
+  "historical_ml": {
+    "split": [
+      1516,
+      379
+    ],
+    "random_forest_test_r2_log": 0.21324,
+    "random_forest_test_mae_log": 1.07321,
+    "random_forest_test_rmse_log": 1.40314
+  },
+  "ml_60_20_20": {
+    "models": 8,
+    "feature_sets": {
+      "A": 13,
+      "B": 22,
+      "C": 79
+    },
+    "configurations": 24,
+    "chosen": "Random Forest / C",
+    "selection": "evaluation MAE log, then RMSE log",
+    "train": {
+      "n": 1137,
+      "r2_log": 0.52865,
+      "mae_log": 0.88222,
+      "rmse_log": 1.12844
+    },
+    "evaluation": {
+      "n": 379,
+      "r2_log": 0.262273,
+      "mae_log": 1.07038,
+      "rmse_log": 1.42058,
+      "r2_ccu": -0.003856,
+      "mae_ccu": 4792.969643
+    },
+    "blind_posthoc": {
+      "n": 379,
+      "r2_log": 0.21476,
+      "mae_log": 1.13842,
+      "rmse_log": 1.43936
+    }
+  },
+  "clustering": {
+    "objects": "features",
+    "n": 77,
+    "k": 11,
+    "silhouette": 0.08798934492258698,
+    "largest_cluster": 54,
+    "largest_cluster_mean_jaccard": 0.13178
+  },
+  "knowledge": {
+    "taxonomy_entities": 1423,
+    "classes": 10,
+    "codebook_cards": 120,
+    "criteria": 735,
+    "inclusion": 340,
+    "exclusion": 395,
+    "indicators": 276,
+    "status": "DRAFT_UNVALIDATED"
+  },
+  "retrieval": {
+    "games": 3,
+    "documents": 6,
+    "chunks": 28,
+    "embedding_dimensions": 384,
+    "tfidf_scores": 8538,
+    "e5_scores": 25614,
+    "e5_rank_agreement": 1.0,
+    "e5_max_abs_delta": 2.9798889134013962e-08,
+    "hybrid_top50_union": {
+      "Dota 2": 87,
+      "Hearts of Iron IV": 91,
+      "Stardew Valley": 94
+    }
+  },
+  "llm": {
+    "compared_pairs": 60,
+    "matching_decisions": 56,
+    "agreement": 0.9333333333333333,
+    "cohen_kappa": 0.7604790419161677,
+    "status_order": [
+      "POSITIVE",
+      "UNKNOWN",
+      "NEGATIVE"
+    ],
+    "transition_matrix_old_rows_new_cols": [
+      [
+        8,
+        1,
+        0
+      ],
+      [
+        3,
+        48,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "historical_positive": 9,
+    "reproduced_positive": 11,
+    "locally_validated": 60,
+    "estimated_cost_rub": 4.085324,
+    "local_changes": {
+      "evidence_status": 6,
+      "annotation_evidence_ids": 3,
+      "presence": 1
+    }
+  }
+}

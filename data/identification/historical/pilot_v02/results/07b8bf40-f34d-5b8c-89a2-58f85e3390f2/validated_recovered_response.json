@@ -1,0 +1,810 @@
+{
+  "annotations": [
+    {
+      "absence_basis": null,
+      "annotation_id": "954042ee-e131-5d34-8ea7-0d6471e62928",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-000035",
+      "evidence_ids": [
+        "EVD-394360-30007e1ff2ed9cf4",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Описание упоминает стратегические способности и цели, но не подтверждают числовой показатель результата с оценочной функцией.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "475ca8ec-9d48-58b7-a502-4cc26dfcc8f8",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "MET",
+        "I02": "MET"
+      },
+      "entity_id": "GST-000023",
+      "evidence_ids": [
+        "EVD-394360-30007e1ff2ed9cf4"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Средства (индустриальная мощь, дипломатический альянс) и их применение для ведения войны документированы. Интенсивность не калибрована.",
+      "status": "PROVISIONAL"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "aee1b8c7-62b0-54fe-bf8b-ed7e20d222da",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-000028",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельствует только о строительстве индустриальной мощи; выделенного лимита расходов не описано.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "a6fcaae6-3828-5253-b043-722a233abd9a",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-000891",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Описание решений и альтернативных исторических путей не содержит правила начисления счёта за действие.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "c63956b5-11ef-56a4-a971-cb82ee376357",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-001000",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Упоминаются исследование способов производства, инструкции фабрикам и производство военными фабриками, но последовательная цепочка преобразования ресурсов не установлена.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "ca0ad24c-572f-55ac-817b-5417ba291d2a",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-001011",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Строительство индустриальной мощи может быть вложением, но свидетельства не описывают затраты и будущую отдачу как правило.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "0634ce99-ea39-5710-bbcd-2d89981348ba",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "entity_id": "GST-000989",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Упоминаются шаблоны дивизий, исследование и политические цели, но конкуренция за общий ограниченный ресурс не документирована.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "8a0bd466-54f7-5339-9862-ea4568cb94b9",
+      "app_id": 394360,
+      "claim_type": "AVAILABLE",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-001175",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Описана война против идеологических противников как игровой процесс, но это не доказывает состязательный режим с сопоставлением результатов участников.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "bd22dadf-e63a-5adf-93b7-549e63e29e65",
+      "app_id": 394360,
+      "claim_type": "AVAILABLE",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "entity_id": "GST-001147",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Для OBS01 допускается только AVAILABLE, но наличие возможностей долгосрочного планирования не документировано достаточно для критериев.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "3f5aecae-3522-5531-ac80-eafb762277de",
+      "app_id": 394360,
+      "claim_type": "AVAILABLE",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "entity_id": "GST-001202",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Дипломатический альянс упомянут, но правила переговорного режима по экономическим условиям не документированы.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "9798d23f-e184-59f5-9443-3cb5ffa7545a",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "entity_id": "GST-001363",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Исследование, инструкции фабрикам и производство упомянуты, но конфигурация взаимосвязанных производственных стадий не подтверждена.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "8c77652a-e3dc-536c-b568-985818408a93",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "entity_id": "GST-001361",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Импорт потребляет гражданскую промышленность (вторичный источник), но организованная торговая площадка с правилами сделок не документирована.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "4692cf7d-657a-5d26-9ab8-862a87755df6",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-000157",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Производство военными фабриками и импорт гражданской промышленностью описаны, но распределение и потребление в едином контуре не документированы.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "f036f800-5c94-58f9-8563-9a8b27170d13",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "entity_id": "GST-000175",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Инструкции фабрикам и производство оборудования упомянуты, но система координации хозяйственных процессов как единицы не установлена.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "9ce9ad63-82a2-5e20-9b9d-9b4a051dffe4",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-000257",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Данных об уровне цен и его изменении во времени нет.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "c87d7bd4-585f-5d89-9a24-9b1f74376965",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "MET",
+        "I02": "MET"
+      },
+      "entity_id": "GST-000379",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Альтернативы и различающиеся последствия решений документированы в официальном описании.",
+      "status": "PROVISIONAL"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "57e8c7e9-ba22-5f32-8aad-c091b44148e7",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "MET",
+        "I02": "MET"
+      },
+      "entity_id": "GST-000498",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Условия самостоятельного выбора документированы.",
+      "status": "PROVISIONAL"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "a2e4974e-0854-524d-9303-768d6692388c",
+      "app_id": 394360,
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-000628",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Пилот: для PE presence всегда null. Измерений переживания нет.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "afd03700-1cb8-531f-bcab-7f127ac20d5b",
+      "app_id": 394360,
+      "claim_type": "TECHNICAL",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-000774",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Пилот: для TS presence всегда null. Технических свидетельств нет.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "absence_basis": null,
+      "annotation_id": "2ba9e5c7-e1a8-56d0-9548-df1a620af783",
+      "app_id": 394360,
+      "claim_type": "TECHNICAL",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "entity_id": "GST-000875",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Пилот: для TS presence всегда null. Технических свидетельств нет.",
+      "status": "REVIEW_REQUIRED"
+    }
+  ],
+  "claims": [],
+  "criterion_decisions": [
+    {
+      "annotation_id": "954042ee-e131-5d34-8ea7-0d6471e62928",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000035",
+      "evidence_ids": [],
+      "rationale": "В свидетельствах не описано числовое поле результата участника, команды или попытки."
+    },
+    {
+      "annotation_id": "954042ee-e131-5d34-8ea7-0d6471e62928",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000035",
+      "evidence_ids": [],
+      "rationale": "Нет правила, связывающего числовое значение с выполнением действий или итогом игры."
+    },
+    {
+      "annotation_id": "475ca8ec-9d48-58b7-a502-4cc26dfcc8f8",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "MET",
+      "entity_id": "GST-000023",
+      "evidence_ids": [
+        "EVD-394360-30007e1ff2ed9cf4"
+      ],
+      "rationale": "Описано строительство индустриальной мощи и дипломатического альянса, то есть доступные участнику средства."
+    },
+    {
+      "annotation_id": "475ca8ec-9d48-58b7-a502-4cc26dfcc8f8",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "MET",
+      "entity_id": "GST-000023",
+      "evidence_ids": [
+        "EVD-394360-30007e1ff2ed9cf4"
+      ],
+      "rationale": "Индустриальная мощь и альянс используются для ведения войны против идеологических противников — конкретная операция применения для игровой цели."
+    },
+    {
+      "annotation_id": "aee1b8c7-62b0-54fe-bf8b-ed7e20d222da",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000028",
+      "evidence_ids": [],
+      "rationale": "Не определены объём средств и контекст его выделения."
+    },
+    {
+      "annotation_id": "aee1b8c7-62b0-54fe-bf8b-ed7e20d222da",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000028",
+      "evidence_ids": [],
+      "rationale": "Нет правила соотнесения расходов с выделенным объёмом."
+    },
+    {
+      "annotation_id": "a6fcaae6-3828-5253-b043-722a233abd9a",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000891",
+      "evidence_ids": [],
+      "rationale": "Триггер действия, увеличивающий счёт, не определён."
+    },
+    {
+      "annotation_id": "a6fcaae6-3828-5253-b043-722a233abd9a",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000891",
+      "evidence_ids": [],
+      "rationale": "Правило приращения игрового счёта не документировано."
+    },
+    {
+      "annotation_id": "c63956b5-11ef-56a4-a971-cb82ee376357",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001000",
+      "evidence_ids": [],
+      "rationale": "Не описаны две отдельные операции преобразования с определёнными входами и выходами."
+    },
+    {
+      "annotation_id": "c63956b5-11ef-56a4-a971-cb82ee376357",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001000",
+      "evidence_ids": [],
+      "rationale": "Нет указания, что продукт одной операции используется как ресурс следующей."
+    },
+    {
+      "annotation_id": "ca0ad24c-572f-55ac-817b-5417ba291d2a",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001011",
+      "evidence_ids": [],
+      "rationale": "Не описаны правила направления средств на создание будущей отдачи."
+    },
+    {
+      "annotation_id": "ca0ad24c-572f-55ac-817b-5417ba291d2a",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001011",
+      "evidence_ids": [],
+      "rationale": "Нет установленной игровой зависимости между вложением и будущим результатом, отличной от немедленного потребления."
+    },
+    {
+      "annotation_id": "0634ce99-ea39-5710-bbcd-2d89981348ba",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000989",
+      "evidence_ids": [],
+      "rationale": "Не описан общий учитываемый ресурс с ограничением объёма."
+    },
+    {
+      "annotation_id": "0634ce99-ea39-5710-bbcd-2d89981348ba",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000989",
+      "evidence_ids": [],
+      "rationale": "Нет минимум двух альтернативных задач, конкурирующих за один ресурс."
+    },
+    {
+      "annotation_id": "0634ce99-ea39-5710-bbcd-2d89981348ba",
+      "app_id": 394360,
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000989",
+      "evidence_ids": [],
+      "rationale": "Нет правила назначения объёма, доли или приоритета задач."
+    },
+    {
+      "annotation_id": "8a0bd466-54f7-5339-9862-ea4568cb94b9",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001175",
+      "evidence_ids": [],
+      "rationale": "Не подтверждено минимум двух участников с сопоставимыми результатами по общей метрике."
+    },
+    {
+      "annotation_id": "8a0bd466-54f7-5339-9862-ea4568cb94b9",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001175",
+      "evidence_ids": [],
+      "rationale": "Правила или действия не организованы вокруг соперничества за лучший результат в предоставленных текстах."
+    },
+    {
+      "annotation_id": "bd22dadf-e63a-5adf-93b7-549e63e29e65",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001147",
+      "evidence_ids": [],
+      "rationale": "Не подтверждено, что участник формулирует цель за пределами ближайшего тактического решения."
+    },
+    {
+      "annotation_id": "bd22dadf-e63a-5adf-93b7-549e63e29e65",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001147",
+      "evidence_ids": [],
+      "rationale": "Не предоставлен артефакт плана с горизонтом."
+    },
+    {
+      "annotation_id": "bd22dadf-e63a-5adf-93b7-549e63e29e65",
+      "app_id": 394360,
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001147",
+      "evidence_ids": [],
+      "rationale": "Нет записи связанных решений или распределения средств ради цели."
+    },
+    {
+      "annotation_id": "3f5aecae-3522-5531-ac80-eafb762277de",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001202",
+      "evidence_ids": [],
+      "rationale": "Не описаны две стороны экономической операции."
+    },
+    {
+      "annotation_id": "3f5aecae-3522-5531-ac80-eafb762277de",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001202",
+      "evidence_ids": [],
+      "rationale": "Не описана возможность согласования цены, объёма, срока или иного условия."
+    },
+    {
+      "annotation_id": "3f5aecae-3522-5531-ac80-eafb762277de",
+      "app_id": 394360,
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001202",
+      "evidence_ids": [],
+      "rationale": "Нет обмена предложениями или согласования условия."
+    },
+    {
+      "annotation_id": "9798d23f-e184-59f5-9443-3cb5ffa7545a",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001363",
+      "evidence_ids": [],
+      "rationale": "Не описаны минимум две производственные стадии с определёнными входами и выходами."
+    },
+    {
+      "annotation_id": "9798d23f-e184-59f5-9443-3cb5ffa7545a",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001363",
+      "evidence_ids": [],
+      "rationale": "Нет передачи промежуточного продукта между стадиями."
+    },
+    {
+      "annotation_id": "9798d23f-e184-59f5-9443-3cb5ffa7545a",
+      "app_id": 394360,
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001363",
+      "evidence_ids": [],
+      "rationale": "Целостный производственный маршрут не установлен."
+    },
+    {
+      "annotation_id": "8c77652a-e3dc-536c-b568-985818408a93",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001361",
+      "evidence_ids": [],
+      "rationale": "Не подтверждены предметы обмена и минимум две стороны."
+    },
+    {
+      "annotation_id": "8c77652a-e3dc-536c-b568-985818408a93",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001361",
+      "evidence_ids": [],
+      "rationale": "Нет организованного механизма сделок с условиями обмена."
+    },
+    {
+      "annotation_id": "8c77652a-e3dc-536c-b568-985818408a93",
+      "app_id": 394360,
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-001361",
+      "evidence_ids": [],
+      "rationale": "Устойчивая конструкция обмена не установлена."
+    },
+    {
+      "annotation_id": "4692cf7d-657a-5d26-9ab8-862a87755df6",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000157",
+      "evidence_ids": [],
+      "rationale": "Не подтверждены все четыре функции (производство, распределение, обмен, потребление) в едином контуре."
+    },
+    {
+      "annotation_id": "4692cf7d-657a-5d26-9ab8-862a87755df6",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000157",
+      "evidence_ids": [],
+      "rationale": "Связи потоков ресурсов между процессами не установлены."
+    },
+    {
+      "annotation_id": "f036f800-5c94-58f9-8563-9a8b27170d13",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000175",
+      "evidence_ids": [],
+      "rationale": "Не выделена хозяйственная единица с управляемыми процессами."
+    },
+    {
+      "annotation_id": "f036f800-5c94-58f9-8563-9a8b27170d13",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000175",
+      "evidence_ids": [],
+      "rationale": "Не подтверждены минимум два различных хозяйственных процесса."
+    },
+    {
+      "annotation_id": "f036f800-5c94-58f9-8563-9a8b27170d13",
+      "app_id": 394360,
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000175",
+      "evidence_ids": [],
+      "rationale": "Координация процессов через общие ресурсы или взаимозависимые решения не описана."
+    },
+    {
+      "annotation_id": "9ce9ad63-82a2-5e20-9b9d-9b4a051dffe4",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000257",
+      "evidence_ids": [],
+      "rationale": "Нет сопоставимых наблюдений общего уровня цен в двух моментах."
+    },
+    {
+      "annotation_id": "9ce9ad63-82a2-5e20-9b9d-9b4a051dffe4",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000257",
+      "evidence_ids": [],
+      "rationale": "Рост агрегированного уровня цен за интервал не установлен."
+    },
+    {
+      "annotation_id": "c87d7bd4-585f-5d89-9a24-9b1f74376965",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "MET",
+      "entity_id": "GST-000379",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff"
+      ],
+      "rationale": "Указано, что альтернативные исторические пути открываются почти от каждого решения — от малых до крупных, что предполагает не менее двух альтернатив в точке выбора."
+    },
+    {
+      "annotation_id": "c87d7bd4-585f-5d89-9a24-9b1f74376965",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "MET",
+      "entity_id": "GST-000379",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff"
+      ],
+      "rationale": "Различаются малые решения (куда направить атаку) и крупные (восстановление демократий или монархий), что даёт различающиеся траектории/содержание."
+    },
+    {
+      "annotation_id": "57e8c7e9-ba22-5f32-8aad-c091b44148e7",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "MET",
+      "entity_id": "GST-000498",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff"
+      ],
+      "rationale": "Указано, что почти каждое решение открывает альтернативные пути, то есть доступный выбор."
+    },
+    {
+      "annotation_id": "57e8c7e9-ba22-5f32-8aad-c091b44148e7",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "MET",
+      "entity_id": "GST-000498",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "rationale": "Игрок сам выбирает, куда направить атаку, восстанавливать ли демократии или монархии, как проектировать шаблоны дивизий и ставить задачи фабрикам — способ действия определяется участником."
+    },
+    {
+      "annotation_id": "a2e4974e-0854-524d-9303-768d6692388c",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000628",
+      "evidence_ids": [],
+      "rationale": "Нет данных о конкретном участнике или выборке и контексте переживания."
+    },
+    {
+      "annotation_id": "a2e4974e-0854-524d-9303-768d6692388c",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000628",
+      "evidence_ids": [],
+      "rationale": "Нет измерения субъективной результативности собственных действий."
+    },
+    {
+      "annotation_id": "afd03700-1cb8-531f-bcab-7f127ac20d5b",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000774",
+      "evidence_ids": [],
+      "rationale": "Нет технического описания применения PRNG или вызова генератора."
+    },
+    {
+      "annotation_id": "afd03700-1cb8-531f-bcab-7f127ac20d5b",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000774",
+      "evidence_ids": [],
+      "rationale": "Генерация не привязана к установленному компоненту игры."
+    },
+    {
+      "annotation_id": "2ba9e5c7-e1a8-56d0-9548-df1a620af783",
+      "app_id": 394360,
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000875",
+      "evidence_ids": [],
+      "rationale": "Нет технической схемы или журнала автоматической регистрации."
+    },
+    {
+      "annotation_id": "2ba9e5c7-e1a8-56d0-9548-df1a620af783",
+      "app_id": 394360,
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "entity_id": "GST-000875",
+      "evidence_ids": [],
+      "rationale": "Нет данных о записи событий в журнал или хранилище."
+    }
+  ]
+}

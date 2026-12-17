@@ -1,0 +1,114 @@
+﻿app_id,game_name,corpus_id,entity_id,class_id,name_ru,name_en,in_pilot,similarity,rank
+570,Dota 2,A_SHORT,GST-000368,DY,Совместная эволюция стратегий и среды,Co-evolution,False,0.12959593290259114,1
+570,Dota 2,A_SHORT,GST-000124,GE,Жизнь,Life,False,0.123044627756773,2
+570,Dota 2,A_SHORT,GST-000243,GS,Система боевых пропусков,Battle Pass System,False,0.07239138420914028,3
+570,Dota 2,A_SHORT,GST-000325,DY,Изменение метаигры,Metagame Evolution,False,0.06841184930006393,4
+570,Dota 2,A_SHORT,GST-001099,GM,Потеря жизни,Life Loss,False,0.06775598261915322,5
+570,Dota 2,A_SHORT,GST-000232,GS,Система персонализации игрового процесса,Gameplay Personalization System,False,0.06399697339592207,6
+570,Dota 2,A_SHORT,GST-001167,GI,Кооперативное прохождение,Cooperative Play,False,0.06027591058652935,7
+570,Dota 2,A_SHORT,GST-000488,DP,Масштабируемость игрового процесса,Gameplay Scalability,False,0.060246051691439956,8
+570,Dota 2,A_SHORT,GST-000670,PE,Удовольствие от игрового процесса,Gameplay Enjoyment,False,0.060246051691439956,8
+570,Dota 2,A_SHORT,GST-001314,GD,Перестраиваемый игровой процесс,Reconfigurable Gameplay,False,0.060246051691439956,8
+570,Dota 2,A_SHORT,GST-000473,DP,Инклюзивность игрового опыта,Inclusive Play,False,0.05824918624752829,11
+570,Dota 2,A_SHORT,GST-001032,GM,Скрытый розыгрыш,Face-down Play,False,0.05824918624752829,11
+570,Dota 2,A_SHORT,GST-001327,GD,Повторное прохождение с преимуществами,New Game Plus,False,0.05032619901744382,13
+570,Dota 2,A_SHORT,GST-000484,DP,Согласованность игровых циклов,Gameplay Loop Coherence,False,0.04915998186553212,14
+570,Dota 2,A_SHORT,GST-001411,GD,Система контрольных точек,Checkpoint-based Play,True,0.04842993745324794,15
+570,Dota 2,A_SHORT,GST-001379,GD,Драфтовая конструкция,Draft-based Play,False,0.047359736358592565,16
+570,Dota 2,A_SHORT,GST-001377,GD,Предварительная сборка колоды,Constructed Deck Play,False,0.04596796775845104,17
+570,Dota 2,B_EXTENDED,GST-000207,GS,Система баланса участников,Competitive Balance System,False,0.09688242788688017,1
+570,Dota 2,B_EXTENDED,GST-001411,GD,Система контрольных точек,Checkpoint-based Play,True,0.05943785289336882,2
+570,Dota 2,B_EXTENDED,GST-001379,GD,Драфтовая конструкция,Draft-based Play,False,0.05812439971594411,3
+570,Dota 2,B_EXTENDED,GST-001327,GD,Повторное прохождение с преимуществами,New Game Plus,False,0.0570788863617748,4
+570,Dota 2,B_EXTENDED,GST-001020,GM,Розыгрыш карточки,Card Playing,False,0.05668490133819774,5
+570,Dota 2,B_EXTENDED,GST-001249,GI,Отыгрывание роли,Role-playing,False,0.05663753066524591,6
+570,Dota 2,B_EXTENDED,GST-000205,GS,Система подбора участников,Matchmaking System,False,0.05653635906065832,7
+570,Dota 2,B_EXTENDED,GST-000368,DY,Совместная эволюция стратегий и среды,Co-evolution,False,0.05653635906065832,7
+570,Dota 2,B_EXTENDED,GST-001062,GM,Подбор соперников,Matchmaking,False,0.05653635906065832,7
+570,Dota 2,B_EXTENDED,GST-001167,GI,Кооперативное прохождение,Cooperative Play,False,0.05518390835108463,10
+570,Dota 2,B_EXTENDED,GST-000124,GE,Жизнь,Life,False,0.05367834545063008,11
+570,Dota 2,B_EXTENDED,GST-000473,DP,Инклюзивность игрового опыта,Inclusive Play,False,0.05332839809685478,12
+570,Dota 2,B_EXTENDED,GST-001032,GM,Скрытый розыгрыш,Face-down Play,False,0.05332839809685478,12
+570,Dota 2,B_EXTENDED,GST-000023,GE,Игровой ресурс,Game Resource,True,0.05242750717621118,14
+570,Dota 2,B_EXTENDED,GST-000070,GE,Игровая карточка,Game Card,False,0.052026107043249316,15
+570,Dota 2,B_EXTENDED,GST-000011,GE,Игровой предмет,Game Item,False,0.050438163659755966,16
+570,Dota 2,B_EXTENDED,GST-000134,GE,Игровое событие,Game Event,False,0.05025629651925184,17
+570,Dota 2,B_EXTENDED,GST-000191,GS,Система игрового времени,Game Time System,False,0.05025629651925184,17
+570,Dota 2,B_EXTENDED,GST-000024,GE,Игровая валюта,Game Currency,True,0.048725737134154776,19
+570,Dota 2,B_EXTENDED,GST-000035,GE,Игровые очки,Game Points,True,0.048342987392676284,20
+570,Dota 2,B_EXTENDED,GST-000215,GS,Система игровых знаний,Game Knowledge System,False,0.048342987392676284,20
+394360,Hearts of Iron IV,A_SHORT,GST-000013,GE,Оружие,Weapon,False,0.14951320422127543,1
+394360,Hearts of Iron IV,A_SHORT,GST-000050,GE,Способность,Ability,True,0.12059251329859694,2
+394360,Hearts of Iron IV,A_SHORT,GST-000189,GS,Система моделирования мира,World Simulation System,False,0.09968558639660821,3
+394360,Hearts of Iron IV,A_SHORT,GST-001417,GD,Адаптивный игровой мир,Adaptive World,False,0.09911868461214669,4
+394360,Hearts of Iron IV,A_SHORT,GST-001329,GD,Открытый мир,Open World,False,0.09773013845742747,5
+394360,Hearts of Iron IV,A_SHORT,GST-000453,DP,Последовательность игрового мира,World Consistency,False,0.09684862220259846,6
+394360,Hearts of Iron IV,A_SHORT,GST-001037,GM,Сокрытие карты,Fog of War,False,0.07756423169778867,7
+394360,Hearts of Iron IV,A_SHORT,GST-000791,TS,Процедурная генерация пространства,Procedural World Generation,False,0.07663062445858222,8
+394360,Hearts of Iron IV,A_SHORT,GST-001127,GM,Изменение игровой среды,World State Change,False,0.07470175023584752,9
+394360,Hearts of Iron IV,A_SHORT,GST-001355,GD,Персональный изменяющийся мир,Personalized Evolving World,False,0.07295026871129645,10
+394360,Hearts of Iron IV,A_SHORT,GST-000689,PE,Привязанность к виртуальному миру,Virtual World Attachment,False,0.07285320340834125,11
+394360,Hearts of Iron IV,A_SHORT,GST-001330,GD,Поэтапное открытие мира,Progressive World Discovery,False,0.07164017081005793,12
+394360,Hearts of Iron IV,A_SHORT,GST-001193,GI,Разрешение конфликта,Conflict Resolution,True,0.07154652814218981,13
+394360,Hearts of Iron IV,A_SHORT,GST-001128,GM,Постоянное изменение мира,Persistent World Change,False,0.07100671869199127,14
+394360,Hearts of Iron IV,A_SHORT,GST-000291,DY,Эскалация конфликта,Conflict Escalation,False,0.06975347574576579,15
+394360,Hearts of Iron IV,A_SHORT,GST-000292,DY,Деэскалация конфликта,Conflict De-escalation,False,0.06975347574576579,15
+394360,Hearts of Iron IV,A_SHORT,GST-000072,GE,Карточка способности,Ability Card,False,0.06487674938737274,17
+394360,Hearts of Iron IV,A_SHORT,GST-000547,PT,Демонстрация личной истории,Personal History Display,False,0.06389094931923567,18
+394360,Hearts of Iron IV,A_SHORT,GST-000145,GS,Система навыков и способностей,Skill and Ability System,False,0.06356553068421208,19
+394360,Hearts of Iron IV,A_SHORT,GST-000058,GE,Набор способностей,Ability Set,False,0.061370316266285606,20
+394360,Hearts of Iron IV,B_EXTENDED,GST-001329,GD,Открытый мир,Open World,False,0.07323532291743666,1
+394360,Hearts of Iron IV,B_EXTENDED,GST-001037,GM,Сокрытие карты,Fog of War,False,0.07244796067266845,2
+394360,Hearts of Iron IV,B_EXTENDED,GST-001044,GM,Разрушение объектов,Destruction,False,0.05852214071504788,3
+394360,Hearts of Iron IV,B_EXTENDED,GST-001065,GM,Атака,Attack,False,0.05852214071504788,3
+394360,Hearts of Iron IV,B_EXTENDED,GST-000094,GE,База,Base,False,0.05617301282405778,5
+394360,Hearts of Iron IV,B_EXTENDED,GST-000239,GS,Система внутриигровых покупок,In-game Purchase System,False,0.0548177074624865,6
+394360,Hearts of Iron IV,B_EXTENDED,GST-000189,GS,Система моделирования мира,World Simulation System,False,0.04985169342472669,7
+394360,Hearts of Iron IV,B_EXTENDED,GST-000095,GE,Здание,Building,False,0.049551193214913705,8
+394360,Hearts of Iron IV,B_EXTENDED,GST-000951,GM,Стратегический выбор,Strategic Choice,False,0.04760605487598844,9
+394360,Hearts of Iron IV,B_EXTENDED,GST-000169,GS,Производственная система,Production System,True,0.047202065323923605,10
+394360,Hearts of Iron IV,B_EXTENDED,GST-000991,GM,Производство,Production,False,0.047202065323923605,10
+394360,Hearts of Iron IV,B_EXTENDED,GST-000443,DP,Открытость решений,Open-endedness,False,0.046303243064222524,12
+394360,Hearts of Iron IV,B_EXTENDED,GST-001287,GD,Альтернативные пути к цели,Multiple Goal Paths,False,0.04582578593727824,13
+394360,Hearts of Iron IV,B_EXTENDED,GST-000191,GS,Система игрового времени,Game Time System,False,0.044818836776193305,14
+394360,Hearts of Iron IV,B_EXTENDED,GST-001326,GD,Цикл производства и расширения,Production–Expansion Loop,False,0.04297412756952998,15
+394360,Hearts of Iron IV,B_EXTENDED,GST-000547,PT,Демонстрация личной истории,Personal History Display,False,0.04234232565200075,16
+394360,Hearts of Iron IV,B_EXTENDED,GST-000322,DY,Возникновение новых стратегий,Strategy Emergence,False,0.04006156067510776,17
+394360,Hearts of Iron IV,B_EXTENDED,GST-001153,GI,Индивидуальный выбор стратегии,Strategy Selection,False,0.03992041788031663,18
+394360,Hearts of Iron IV,B_EXTENDED,GST-000323,DY,Распространение стратегий,Strategy Diffusion,False,0.03879153086628759,19
+394360,Hearts of Iron IV,B_EXTENDED,GST-001244,GI,Экспериментирование со стратегиями,Strategy Experimentation,False,0.0383620487745629,20
+413150,Stardew Valley,A_SHORT,GST-000122,GE,Игровой ход,Turn,False,0.13737534497274004,1
+413150,Stardew Valley,A_SHORT,GST-000084,GE,Рука игрока,Hand,False,0.13043077669601089,2
+413150,Stardew Valley,A_SHORT,GST-000124,GE,Жизнь,Life,False,0.13043077669601089,2
+413150,Stardew Valley,A_SHORT,GST-001360,GD,Наследственная прогрессия,Inherited Progression,False,0.08653089567065958,4
+413150,Stardew Valley,A_SHORT,GST-000220,GS,Система управления рукой,Hand Management System,False,0.07600308835629878,5
+413150,Stardew Valley,A_SHORT,GST-001380,GD,Управление рукой,Hand Management,False,0.07600308835629878,5
+413150,Stardew Valley,A_SHORT,GST-001073,GM,Чередование ходов,Turn-taking,True,0.07491704356013258,7
+413150,Stardew Valley,A_SHORT,GST-001099,GM,Потеря жизни,Life Loss,False,0.07182325307437984,8
+413150,Stardew Valley,A_SHORT,GST-000058,GE,Набор способностей,Ability Set,False,0.06953205496329157,9
+413150,Stardew Valley,A_SHORT,GST-000983,GM,Завершение коллекции,Set Completion,False,0.06826038370213389,10
+413150,Stardew Valley,A_SHORT,GST-000021,GE,Коллекционный набор,Collection Set,False,0.06783859725045648,11
+413150,Stardew Valley,A_SHORT,GST-000984,GM,Бонус за комплект,Set Bonus,False,0.06514799378575846,12
+413150,Stardew Valley,A_SHORT,GST-000887,TS,Интегрированные редакторы контента,Content Editing Tools,False,0.06085336654668846,13
+413150,Stardew Valley,A_SHORT,GST-001327,GD,Повторное прохождение с преимуществами,New Game Plus,False,0.053347190736183096,14
+413150,Stardew Valley,A_SHORT,GST-001027,GM,Ограничение руки,Hand Size Limit,False,0.05149040680726581,15
+413150,Stardew Valley,B_EXTENDED,GST-000124,GE,Жизнь,Life,False,0.08570564425037504,1
+413150,Stardew Valley,B_EXTENDED,GST-000179,GS,Система создания предметов,Crafting System,True,0.07013154870049808,2
+413150,Stardew Valley,B_EXTENDED,GST-000992,GM,Конструирование,Crafting,False,0.07013154870049808,2
+413150,Stardew Valley,B_EXTENDED,GST-001320,GD,Фарминг,Farming,False,0.05894791055756828,4
+413150,Stardew Valley,B_EXTENDED,GST-001311,GD,Открытое решение задачи,Open-ended Problem Solving,False,0.05781287404690155,5
+413150,Stardew Valley,B_EXTENDED,GST-000201,GS,Боевая система,Combat System,True,0.056581691907422994,6
+413150,Stardew Valley,B_EXTENDED,GST-000122,GE,Игровой ход,Turn,False,0.054746310132398286,7
+413150,Stardew Valley,B_EXTENDED,GST-001099,GM,Потеря жизни,Life Loss,False,0.04719482880366624,8
+413150,Stardew Valley,B_EXTENDED,GST-001358,GD,Формирование комплекта персонажа,Character Build,False,0.04411116853428021,9
+413150,Stardew Valley,B_EXTENDED,GST-000200,GS,Система управления сообществом,Community Management System,False,0.04335505769457611,10
+413150,Stardew Valley,B_EXTENDED,GST-000156,GS,Система сезонного прогресса,Seasonal Progression System,False,0.04257883866902563,11
+413150,Stardew Valley,B_EXTENDED,GST-000317,DY,Формирование сообщества,Community Formation,False,0.04232609296829621,12
+413150,Stardew Valley,B_EXTENDED,GST-000853,TS,Локальное хранение состояний,Local State Persistence,False,0.04170295197163856,13
+413150,Stardew Valley,B_EXTENDED,GST-001393,GD,Защита сообщества,Community Protection,False,0.04012817693873383,14
+413150,Stardew Valley,B_EXTENDED,GST-000001,GE,Игровой персонаж,Player Character,False,0.03998387950467133,15
+413150,Stardew Valley,B_EXTENDED,GST-000318,DY,Фрагментация сообщества,Community Fragmentation,False,0.03882345781407532,16
+413150,Stardew Valley,B_EXTENDED,GST-001327,GD,Повторное прохождение с преимуществами,New Game Plus,False,0.03866650013507203,17
+413150,Stardew Valley,B_EXTENDED,GST-001354,GD,Персональное пространство,Personal Space,False,0.03637891628200203,18
+413150,Stardew Valley,B_EXTENDED,GST-000092,GE,Маршрут,Route,False,0.03481558557601204,19
+413150,Stardew Valley,B_EXTENDED,GST-000222,GS,Система карточных сражений,Card Combat System,False,0.034222502443755756,20

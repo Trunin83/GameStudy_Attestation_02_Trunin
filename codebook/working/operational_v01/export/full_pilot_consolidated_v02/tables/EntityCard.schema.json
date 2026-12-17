@@ -1,0 +1,147 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "entity_id": {
+      "pattern": "^GST-\\d{6}$",
+      "title": "Entity Id",
+      "type": "string"
+    },
+    "class_id": {
+      "enum": [
+        "GE",
+        "GM",
+        "GI",
+        "GD",
+        "GS",
+        "DY",
+        "DP",
+        "PT",
+        "PE",
+        "TS"
+      ],
+      "title": "Class Id",
+      "type": "string"
+    },
+    "definition_short": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Definition Short",
+      "type": "string"
+    },
+    "operational_definition": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Operational Definition",
+      "type": "string"
+    },
+    "inclusion": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "minItems": 2,
+      "title": "Inclusion",
+      "type": "array"
+    },
+    "exclusions": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Exclusions",
+      "type": "array"
+    },
+    "indicators": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "minItems": 2,
+      "title": "Indicators",
+      "type": "array"
+    },
+    "observation_modes": {
+      "items": {
+        "enum": [
+          "OBS01",
+          "OBS02",
+          "OBS03"
+        ],
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Observation Modes",
+      "type": "array"
+    },
+    "evidence_requirement": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Evidence Requirement",
+      "type": "string"
+    },
+    "absence_rule": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Absence Rule",
+      "type": "string"
+    },
+    "measurement": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Measurement",
+      "type": "string"
+    },
+    "positive_example": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Positive Example",
+      "type": "string"
+    },
+    "negative_example": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Negative Example",
+      "type": "string"
+    },
+    "boundary": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Boundary",
+      "type": "string"
+    },
+    "status": {
+      "const": "DRAFT_UNVALIDATED",
+      "default": "DRAFT_UNVALIDATED",
+      "title": "Status",
+      "type": "string"
+    },
+    "version": {
+      "const": "0.2-draft",
+      "default": "0.2-draft",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "entity_id",
+    "class_id",
+    "definition_short",
+    "operational_definition",
+    "inclusion",
+    "exclusions",
+    "indicators",
+    "observation_modes",
+    "evidence_requirement",
+    "absence_rule",
+    "measurement",
+    "positive_example",
+    "negative_example",
+    "boundary"
+  ],
+  "title": "EntityCard",
+  "type": "object"
+}

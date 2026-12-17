@@ -1,0 +1,15 @@
+{
+  "model_id": "intfloat/multilingual-e5-small",
+  "device": "cpu",
+  "sentence_transformers_version": "6.3.0",
+  "torch_version": "2.15.0",
+  "chunk_words": 60,
+  "chunk_overlap": 15,
+  "representations": {
+    "T1": "text_t1",
+    "T2": "text_t2",
+    "T3": "text_t3"
+  },
+  "aggregation": "max_cosine_similarity",
+  "normalized_embeddings": true
+}

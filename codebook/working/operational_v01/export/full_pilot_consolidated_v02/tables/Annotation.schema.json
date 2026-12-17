@@ -1,0 +1,111 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "app_id": {
+      "exclusiveMinimum": 0,
+      "title": "App Id",
+      "type": "integer"
+    },
+    "entity_id": {
+      "pattern": "^GST-\\d{6}$",
+      "title": "Entity Id",
+      "type": "string"
+    },
+    "context": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Context",
+      "type": "string"
+    },
+    "presence": {
+      "anyOf": [
+        {
+          "enum": [
+            0,
+            1
+          ],
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Presence"
+    },
+    "intensity": {
+      "anyOf": [
+        {
+          "enum": [
+            1,
+            2,
+            3
+          ],
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Intensity"
+    },
+    "confidence": {
+      "anyOf": [
+        {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Confidence"
+    },
+    "observation_mode": {
+      "enum": [
+        "OBS01",
+        "OBS02",
+        "OBS03"
+      ],
+      "title": "Observation Mode",
+      "type": "string"
+    },
+    "evidence_ids": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "title": "Evidence Ids",
+      "type": "array"
+    },
+    "rationale": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Rationale",
+      "type": "string"
+    },
+    "status": {
+      "default": "PROVISIONAL",
+      "enum": [
+        "PROVISIONAL",
+        "REVIEW_REQUIRED"
+      ],
+      "title": "Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "app_id",
+    "entity_id",
+    "context",
+    "presence",
+    "observation_mode",
+    "evidence_ids",
+    "rationale"
+  ],
+  "title": "Annotation",
+  "type": "object"
+}

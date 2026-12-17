@@ -1,0 +1,11 @@
+app_id,game_name,object_id,field,old_value,new_value,reason,added_evidence_ids
+413150,Stardew Valley,EXT-EVD-413150-22e3fb54e1510b14,evidence.status,PRELIMINARY_SOURCE_REVIEWED,EXTRACTED_UNREVIEWED,Schema compatibility,
+413150,Stardew Valley,EXT-EVD-413150-6508a71b4701d241,evidence.status,PRELIMINARY_SOURCE_REVIEWED,EXTRACTED_UNREVIEWED,Schema compatibility,
+394360,Hearts of Iron IV,EXT-EVD-394360-9242a8804f8317c8,evidence.status,PRELIMINARY_SOURCE_REVIEWED,EXTRACTED_UNREVIEWED,Schema compatibility,
+394360,Hearts of Iron IV,EXT-EVD-394360-41b7314365184989,evidence.status,PRELIMINARY_SOURCE_REVIEWED,EXTRACTED_UNREVIEWED,Schema compatibility,
+394360,Hearts of Iron IV,GST-001202,presence,1,,Mandatory criteria not fully met,
+570,Dota 2,EXT-EVD-570-4a63eb1a8c902aac,evidence.status,PRELIMINARY_SOURCE_REVIEWED,EXTRACTED_UNREVIEWED,Schema compatibility,
+570,Dota 2,EXT-EVD-570-a7a2fcffaf8fe84b,evidence.status,PRELIMINARY_SOURCE_REVIEWED,EXTRACTED_UNREVIEWED,Schema compatibility,
+570,Dota 2,GST-000023,annotation.evidence_ids,[],"['EVD-570-9a6e0530b766024f', 'EXT-EVD-570-4a63eb1a8c902aac']",Criterion evidence consistency,"['EVD-570-9a6e0530b766024f', 'EXT-EVD-570-4a63eb1a8c902aac']"
+570,Dota 2,GST-001175,annotation.evidence_ids,[],"['EVD-570-9f4f03b2e27b8b8a', 'EXT-EVD-570-a7a2fcffaf8fe84b']",Criterion evidence consistency,"['EVD-570-9f4f03b2e27b8b8a', 'EXT-EVD-570-a7a2fcffaf8fe84b']"
+570,Dota 2,GST-000498,annotation.evidence_ids,[],"['EVD-570-9a6e0530b766024f', 'EVD-570-a196cda31dc8d92c']",Criterion evidence consistency,"['EVD-570-9a6e0530b766024f', 'EVD-570-a196cda31dc8d92c']"

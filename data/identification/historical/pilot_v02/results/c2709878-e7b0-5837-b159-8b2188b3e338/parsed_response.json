@@ -1,0 +1,580 @@
+{
+  "annotations": [
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств числового поля результата участника, команды или попытки."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств правил, связывающих числовое поле с выполнением действий или итогом игры."
+        }
+      ],
+      "entity_id": "GST-000035",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения наличия числового показателя игрового результата."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Упоминаются предметы и герои, но не указано, что они являются средствами, доступными участнику для достижения целей."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет описания конкретной операции использования, расходования или применения средства."
+        }
+      ],
+      "entity_id": "GST-000023",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения наличия игрового средства."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств выделенного объёма средств для задачи или периода."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств связи расходов или обязательств с выделенным объёмом."
+        }
+      ],
+      "entity_id": "GST-000028",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения наличия выделенного объёма средств."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств триггера действия или условия, связанного с действием, для увеличения счёта."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств правила, по которому выполнение триггера увеличивает игровой счёт."
+        }
+      ],
+      "entity_id": "GST-000891",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения правила увеличения счёта за действия."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет описания двух отдельных операций преобразования ресурсов с определёнными входами и выходами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств использования продукта одной операции как ресурса в другой."
+        }
+      ],
+      "entity_id": "GST-001000",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения последовательного преобразования ресурсов."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет описания затрат средств ради будущей отдачи или производственной возможности."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств игровой зависимости между вложением и будущим результатом."
+        }
+      ],
+      "entity_id": "GST-001011",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения правила вложения средств ради будущего результата."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств общего учитываемого ресурса с ограничением доступного объёма."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств двух альтернативных задач, использующих один ресурс."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правил или решений о назначении объёма, доли или приоритета задач."
+        }
+      ],
+      "entity_id": "GST-000989",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения правила назначения средств на разные задачи."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Упоминаются матчи и стороны, но нет явной общей метрики сравнения результатов участников."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств организации правил или действий вокруг соперничества за лучший результат."
+        }
+      ],
+      "entity_id": "GST-001175",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения соперничества за лучший результат."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств формулирования участником цели за пределами ближайшего тактического решения."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет артефакта плана или самоотчёта с горизонтом и связанными решениями."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств связи решений через приоритеты, зависимости или распределение средств."
+        }
+      ],
+      "entity_id": "GST-001147",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения разработки долгосрочной стратегии."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Продажа предметов подразумевает две стороны, но нет явного указания на экономическую операцию с согласованием."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Цена продажи фиксирована (50%), нет свидетельств возможности согласования условий."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет диалога или журнала предложений и ответов."
+        }
+      ],
+      "entity_id": "GST-001202",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения согласования условий экономических операций."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет описания двух различных производственных стадий с входами и выходами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств передачи промежуточного продукта между стадиями."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств целостного производственного маршрута."
+        }
+      ],
+      "entity_id": "GST-001363",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения конфигурации производственных операций."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Упоминаются предметы и магазин, но нет явного указания на стороны обмена."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Есть продажа предметов, но не описан организованный механизм заключения сделок с условиями обмена."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет подтверждения устойчивой конструкции обмена, а не единичной операции."
+        }
+      ],
+      "entity_id": "GST-001361",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения организованного пространства экономического обмена."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет подтверждения реализации всех четырёх функций (производство, распределение, обмен, потребление) в одном контуре."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств установленных связей потоков ресурсов между процессами."
+        }
+      ],
+      "entity_id": "GST-000157",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения системы организации экономических процессов."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет выделенной хозяйственной единицы с управляемыми процессами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств двух различных хозяйственных процессов."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правил координации процессов через общие ресурсы или взаимозависимые решения."
+        }
+      ],
+      "entity_id": "GST-000175",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения системы координации хозяйственных процессов."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет сопоставимых наблюдений уровня цен или документированного показателя общего уровня цен минимум в двух моментах."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о росте агрегированного уровня цен за интервал."
+        }
+      ],
+      "entity_id": "GST-000257",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения роста общего уровня игровых цен."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет описания точки решения с минимум двумя альтернативами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств различающихся последствий альтернатив по игровому параметру."
+        }
+      ],
+      "entity_id": "GST-000379",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения свойства различающихся последствий альтернатив."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет описания доступного выбора в заданной задаче или области."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств, что участник определяет способ действия, а не выполняет предписанную последовательность."
+        }
+      ],
+      "entity_id": "GST-000498",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения организации условий самостоятельного выбора."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных об ощущении конкретного участника или выборки в контексте игры."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет измерения субъективной результативности собственных действий."
+        }
+      ],
+      "entity_id": "GST-000628",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения переживания результативности."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет технического описания или кода, подтверждающего использование алгоритмической генерации псевдослучайных значений."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет привязки генерации к установленному компоненту или функции исследуемой игры."
+        }
+      ],
+      "entity_id": "GST-000774",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения алгоритмического формирования случайных значений."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств автоматической фиксации данных о событиях игрового процесса без ручного ввода."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет свидетельств записи или передачи данных в журнал, поток событий или хранилище."
+        }
+      ],
+      "entity_id": "GST-000875",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения автоматической регистрации характеристик игрового процесса."
+    }
+  ],
+  "claims": [
+    {
+      "block": "gameplay",
+      "context": "Официальное описание игры; версия неизвестна",
+      "evidence_ids": [
+        "EVD-570-9f4f03b2e27b8b8a"
+      ],
+      "statement": "Dota 2 описывается как игра, в которой ежедневно миллионы игроков сражаются, выбирая одного из более чем ста героев, и регулярные обновления обеспечивают постоянную эволюцию геймплея."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание игры; версия неизвестна",
+      "evidence_ids": [
+        "EVD-570-9a6e0530b766024f"
+      ],
+      "statement": "В игре представлено разнообразие героев, способностей и предметов, и не бывает двух одинаковых игр; любой герой может выполнять несколько ролей."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание игры; версия неизвестна",
+      "evidence_ids": [
+        "EVD-570-a196cda31dc8d92c",
+        "EVD-570-f4c2772e7f53e3ba"
+      ],
+      "statement": "Dota 2 не накладывает ограничений на стиль игры и позволяет игрокам выражать свой стиль; все герои бесплатны, а основной контент доступен всем игрокам."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание игры; версия неизвестна",
+      "evidence_ids": [
+        "EVD-570-f4c2772e7f53e3ba"
+      ],
+      "statement": "Игроки могут собирать косметические предметы для героев и дополнительные материалы, но всё необходимое для игры уже включено до первого матча."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание игры; версия неизвестна",
+      "evidence_ids": [
+        "EVD-570-3090d01cff55757b",
+        "EVD-570-5b3e170f70f89f4d"
+      ],
+      "statement": "Игроки могут играть в кооперативе против ботов, тренироваться в демо-режиме героя и участвовать в матчмейкинге на основе поведения и навыков."
+    },
+    {
+      "block": "game_elements",
+      "context": "Вторичный источник; версия неизвестна",
+      "evidence_ids": [
+        "EXT-EVD-570-4a63eb1a8c902aac"
+      ],
+      "statement": "Предметы можно продать рядом с магазином за 50% от цены покупки; продажа приносит золото продавцу."
+    },
+    {
+      "block": "gameplay",
+      "context": "Вторичный источник; версия неизвестна",
+      "evidence_ids": [
+        "EXT-EVD-570-a7a2fcffaf8fe84b"
+      ],
+      "statement": "Сторона выигрывает матч, разрушив Древний противника."
+    }
+  ]
+}

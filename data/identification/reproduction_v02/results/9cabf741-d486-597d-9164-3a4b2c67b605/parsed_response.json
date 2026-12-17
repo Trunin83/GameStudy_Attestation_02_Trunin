@@ -1,0 +1,635 @@
+{
+  "annotations": [
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "В свидетельствах отсутствует числовое поле результата с подписью и контекстом оценки."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правил, связывающих числовое значение с выполнением действий или итогом игры."
+        }
+      ],
+      "entity_id": "GST-000035",
+      "evidence_ids": [
+        "EVD-394360-5cea2637ab55969d",
+        "EXT-EVD-394360-9242a8804f8317c8",
+        "EXT-EVD-394360-41b7314365184989"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных для подтверждения наличия числового показателя игрового результата."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-394360-41b7314365184989",
+            "EXT-EVD-394360-9242a8804f8317c8"
+          ],
+          "rationale": "Гражданские фабрики и военные фабрики доступны участнику и используются в производстве и строительстве."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-394360-9242a8804f8317c8",
+            "EXT-EVD-394360-41b7314365184989",
+            "EVD-394360-5cea2637ab55969d"
+          ],
+          "rationale": "Указаны конкретные операции использования: импорт ресурсов, строительство и производство оборудования, что способствует достижению игровых целей."
+        }
+      ],
+      "entity_id": "GST-000023",
+      "evidence_ids": [
+        "EXT-EVD-394360-9242a8804f8317c8",
+        "EXT-EVD-394360-41b7314365184989",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Вторичные источники документируют игровые средства (фабрики) и способы их применения."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не определён выделенный объём средств и контекст его выделения; упоминается только использование гражданских фабрик для импорта и строительства, но без указания лимита."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о том, как расходы соотносятся с выделенным объёмом по правилам игры."
+        }
+      ],
+      "entity_id": "GST-000028",
+      "evidence_ids": [
+        "EXT-EVD-394360-9242a8804f8317c8",
+        "EXT-EVD-394360-41b7314365184989"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не содержат информации о выделенном бюджете или лимите средств."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не определён триггер действия или достижения условия, связанного с действием, за который увеличивается счёт."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет сведений о правиле увеличения игрового счёта за действие."
+        }
+      ],
+      "entity_id": "GST-000891",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "В предоставленных свидетельствах отсутствует описание правила начисления счёта за действия."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждено наличие двух отдельных операций преобразования ресурсов с определёнными входами и выходами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о том, что продукт одной операции используется как ресурс в другой по игровым правилам."
+        }
+      ],
+      "entity_id": "GST-001000",
+      "evidence_ids": [
+        "EXT-EVD-394360-41b7314365184989",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не описывают последовательное преобразование ресурсов с передачей промежуточного продукта."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не установлено, что правила предусматривают направление средств на создание или увеличение будущей отдачи либо производственной возможности."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных об игровой зависимости между вложением и ожидаемым результатом, отличной от немедленного потребления."
+        }
+      ],
+      "entity_id": "GST-001011",
+      "evidence_ids": [
+        "EVD-394360-5cea2637ab55969d",
+        "EXT-EVD-394360-41b7314365184989"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не содержат явного описания вложения средств ради будущей отдачи."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-394360-9242a8804f8317c8"
+          ],
+          "rationale": "Гражданские фабрики используются для импорта ресурсов и строительства, что предполагает общий учитываемый ресурс (гражданские фабрики)."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-394360-9242a8804f8317c8"
+          ],
+          "rationale": "Указаны две альтернативные задачи, использующие гражданские фабрики: импорт ресурсов и строительство."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правила или решения о назначении объёма, доли либо приоритета задач для гражданских фабрик."
+        }
+      ],
+      "entity_id": "GST-000989",
+      "evidence_ids": [
+        "EXT-EVD-394360-9242a8804f8317c8",
+        "EXT-EVD-394360-41b7314365184989"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно данных о механизме распределения общего ресурса между задачами."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-30007e1ff2ed9cf4"
+          ],
+          "rationale": "Упоминается ведение войны против идеологических противников, что предполагает наличие сторон с сопоставимыми результатами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-30007e1ff2ed9cf4",
+            "EVD-394360-276dd6eaeed49bff"
+          ],
+          "rationale": "Описывается противостояние идеологических противников и альтернативные исторические пути, что организует действия вокруг соперничества."
+        }
+      ],
+      "entity_id": "GST-001175",
+      "evidence_ids": [
+        "EVD-394360-30007e1ff2ed9cf4",
+        "EVD-394360-276dd6eaeed49bff"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Правила игры в официальном описании подтверждают возможность соперничества за лучший результат (доступно, но не наблюдается)."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-276dd6eaeed49bff",
+            "EVD-394360-5cea2637ab55969d"
+          ],
+          "rationale": "Описывается возможность выбора долгосрочных политических целей (например, восстановление демократии или монархии) и планирования военной стратегии, что выходит за пределы ближайшего тактического решения."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-5cea2637ab55969d"
+          ],
+          "rationale": "Упомянуты связанные решения: проектирование дивизий, исследование, заводские инструкции и политические цели, что предполагает горизонт планирования."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-5cea2637ab55969d"
+          ],
+          "rationale": "Связь решений выражена через приоритеты и распределение средств (заводские инструкции, политические objectives)."
+        }
+      ],
+      "entity_id": "GST-001147",
+      "evidence_ids": [
+        "EVD-394360-5cea2637ab55969d",
+        "EVD-394360-276dd6eaeed49bff"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Документация подтверждает возможность долгосрочного планирования, но не факт его осуществления игроком."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-30007e1ff2ed9cf4"
+          ],
+          "rationale": "Упоминается создание дипломатического альянса, что предполагает как минимум две стороны."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждена возможность согласования цены, объёма, срока или иного условия экономической операции."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных об обмене предложениями или согласовании условий."
+        }
+      ],
+      "entity_id": "GST-001202",
+      "evidence_ids": [
+        "EVD-394360-30007e1ff2ed9cf4"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Свидетельства не содержат информации о переговорном процессе по условиям экономических операций."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждено наличие двух различных производственных стадий с определёнными входами и выходами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о передаче промежуточного продукта между стадиями."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не показано, что стадии образуют целостный производственный маршрут."
+        }
+      ],
+      "entity_id": "GST-001363",
+      "evidence_ids": [
+        "EXT-EVD-394360-41b7314365184989",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не описывают последовательность взаимосвязанных производственных операций."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждено наличие предметов экономического обмена и как минимум двух сторон."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных об организованном механизме заключения сделок с определёнными условиями обмена."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не показано, что механизм образует устойчивую конструкцию обмена."
+        }
+      ],
+      "entity_id": "GST-001361",
+      "evidence_ids": [
+        "EXT-EVD-394360-9242a8804f8317c8"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не содержат информации об организованном пространстве экономического обмена."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждено наличие всех четырёх функций (производство, распределение, обмен и потребление) в одном контуре."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных об установленных связях потоков ресурсов или экономических правил между процессами."
+        }
+      ],
+      "entity_id": "GST-000157",
+      "evidence_ids": [
+        "EXT-EVD-394360-9242a8804f8317c8",
+        "EXT-EVD-394360-41b7314365184989",
+        "EVD-394360-30007e1ff2ed9cf4"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не описывают полный экономический контур с четырьмя функциями."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не выделена хозяйственная единица с управляемыми процессами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждено наличие как минимум двух различных хозяйственных процессов в рамках одной единицы."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о правилах координации процессов через общие ресурсы или ограничения."
+        }
+      ],
+      "entity_id": "GST-000175",
+      "evidence_ids": [
+        "EXT-EVD-394360-41b7314365184989",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не содержат описания системы координации хозяйственных процессов."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет сопоставимых наблюдений уровня цен или документированного показателя общего уровня цен в двух моментах."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о росте агрегированного уровня цен за интервал."
+        }
+      ],
+      "entity_id": "GST-000257",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не содержат информации о динамике общего уровня цен."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-276dd6eaeed49bff"
+          ],
+          "rationale": "Упомянуты альтернативные исторические пути, открывающиеся в зависимости от решений (например, восстановление демократий или монархий)."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-276dd6eaeed49bff"
+          ],
+          "rationale": "Разные решения ведут к различающимся историческим путям, что является различием по установленному игровому содержанию."
+        }
+      ],
+      "entity_id": "GST-000379",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Документация подтверждает наличие точки выбора с альтернативами, ведущими к различающимся последствиям."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-276dd6eaeed49bff",
+            "EVD-394360-5cea2637ab55969d"
+          ],
+          "rationale": "Упомянуты альтернативные исторические пути и возможность планировать стратегию, проектировать дивизии, исследовать и выбирать политические цели."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-276dd6eaeed49bff",
+            "EVD-394360-5cea2637ab55969d"
+          ],
+          "rationale": "Игрок самостоятельно принимает решения о выборе пути и способах действий, а не выполняет единственную предписанную последовательность."
+        }
+      ],
+      "entity_id": "GST-000498",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Документация подтверждает возможность самостоятельного выбора способа действия."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о переживаниях конкретного участника или выборки."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет измерения субъективной результативности собственных действий."
+        }
+      ],
+      "entity_id": "GST-000628",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не содержат данных о переживании результативности."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет технического описания или проверяемого анализа использования PRNG."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет привязки генерации к установленному компоненту игры."
+        }
+      ],
+      "entity_id": "GST-000774",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не содержат информации об алгоритмическом формировании случайных значений."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание и вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет сведений об автоматической регистрации характеристик игрового процесса."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о записи или передаче данных в журнал или хранилище."
+        }
+      ],
+      "entity_id": "GST-000875",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства не содержат информации об автоматической регистрации."
+    }
+  ],
+  "claims": [
+    {
+      "block": "game_concept",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-394360-30007e1ff2ed9cf4"
+      ],
+      "statement": "В игре можно строить промышленную державу и дипломатический альянс для ведения войны."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "statement": "Игрок планирует военную стратегию, проектирует шаблоны дивизий, исследует новые способы производства, задаёт заводские инструкции и преследует политические цели."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff"
+      ],
+      "statement": "Почти каждое решение открывает альтернативные исторические пути."
+    },
+    {
+      "block": "game_elements",
+      "context": "Вторичный источник; версия игры неизвестна",
+      "evidence_ids": [
+        "EXT-EVD-394360-9242a8804f8317c8",
+        "EXT-EVD-394360-41b7314365184989"
+      ],
+      "statement": "Гражданские фабрики используются для импорта ресурсов и строительства, военные фабрики производят оборудование."
+    }
+  ]
+}

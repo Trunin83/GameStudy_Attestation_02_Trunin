@@ -1,0 +1,78 @@
+feature,description,feature_group,cluster,games_count
+category_62,Family Sharing,Category,1,1729
+category_2,Single-player,Category,1,1709
+category_22,Steam Achievements,Category,1,1492
+category_23,Steam Cloud,Category,1,1238
+category_1,Multi-player,Category,1,1018
+genre_1,Action,Genre,1,944
+category_29,Steam Trading Cards,Category,1,912
+category_28,Full controller support,Category,1,821
+genre_23,Indie,Genre,1,773
+genre_25,Adventure,Genre,1,706
+category_9,Co-op,Category,1,703
+genre_28,Simulation,Genre,1,639
+genre_2,Strategy,Genre,1,630
+genre_3,RPG,Genre,1,610
+category_38,Online Co-op,Category,1,598
+category_49,PvP,Category,1,570
+category_36,Online PvP,Category,1,548
+category_55,DualShock Controller Support,Category,1,462
+category_57,DualSense Controller Support,Category,1,435
+category_18,Partial Controller Support,Category,1,389
+genre_4,Casual,Genre,1,362
+category_68,Custom Volume Controls,Category,1,360
+category_58,DualSense Controller Support,Category,1,354
+category_30,Steam Workshop,Category,1,352
+category_56,DualShock Controller Support,Category,1,332
+category_42,Remote Play on Tablet,Category,1,319
+category_35,In-App Purchases,Category,1,314
+category_69,Stereo Sound,Category,1,312
+category_74,Playable without Timed Input,Category,1,286
+category_27,Cross-Platform Multiplayer,Category,1,280
+category_78,Adjustable Difficulty,Category,1,254
+category_67,Camera Comfort,Category,1,244
+category_43,Remote Play on TV,Category,1,243
+category_41,Remote Play on Phone,Category,1,216
+category_79,Save Anytime,Category,1,211
+category_70,Surround Sound,Category,1,199
+category_17,Includes level editor,Category,1,197
+category_44,Remote Play Together,Category,1,193
+category_24,Shared/Split Screen,Category,1,191
+genre_29,Massively Multiplayer,Genre,1,174
+category_25,Steam Leaderboards,Category,1,172
+category_66,Color Alternatives,Category,1,160
+category_15,Stats,Category,1,149
+category_39,Shared/Split Screen Co-op,Category,1,136
+category_20,MMO,Category,1,132
+category_37,Shared/Split Screen PvP,Category,1,130
+category_64,Adjustable Text Size,Category,1,128
+category_75,Keyboard Only Option,Category,1,107
+category_61,HDR available,Category,1,100
+category_76,Mouse Only Option,Category,1,96
+category_65,Subtitle Options,Category,1,93
+category_13,Captions available,Category,1,83
+category_59,Steam Input API Support,Category,1,67
+category_77,Touch Only Option,Category,1,27
+category_60,Gamepad Recommended,Category,2,84
+genre_18,Sports,Genre,2,81
+genre_9,Racing,Genre,2,75
+genre_70,Early Access,Genre,3,127
+category_8,Valve Anti-Cheat enabled,Category,4,46
+category_14,Commentary available,Category,4,13
+category_16,Includes Source SDK,Category,4,13
+category_63,Steam Timeline,Category,4,10
+category_53,VR Supported,Category,5,40
+category_52,Tracked Controller Support,Category,5,29
+category_31,VR Support,Category,5,10
+category_54,VR Only,Category,5,9
+category_40,SteamVR Collectibles,Category,5,2
+category_32,Steam Turn Notifications,Category,6,9
+category_48,LAN Co-op,Category,7,83
+category_47,LAN PvP,Category,7,67
+category_51,Steam Workshop,Category,8,15
+category_71,Narrated Game Menus,Category,9,21
+category_81,#category_playable_without_vision,Category,9,3
+category_72,Chat Speech-to-text,Category,10,13
+category_73,Chat Text-to-speech,Category,10,10
+category_80,#category_playable_at_your_own_pace,Category,11,47
+category_82,#category_contrast_controls,Category,11,16

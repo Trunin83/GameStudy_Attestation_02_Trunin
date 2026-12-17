@@ -1,0 +1,874 @@
+{
+  "claims": [
+    {
+      "claim_id": "1ad7e601-826a-5fc5-b1b9-9bdf4bef5f17",
+      "app_id": 570,
+      "block": "gameplay",
+      "statement": "Dota 2 — многопользовательская игра, в которой ежедневно миллионы игроков сражаются, выбирая одного из более чем ста героев.",
+      "evidence_ids": [
+        "EVD-570-9f4f03b2e27b8b8a"
+      ],
+      "context": "Официальное описание продукта; версия игры неизвестна.",
+      "status": "PROVISIONAL"
+    },
+    {
+      "claim_id": "80ba1a72-7adf-55c8-93b3-f01da2a32a55",
+      "app_id": 570,
+      "block": "gameplay",
+      "statement": "Dota 2 предлагает разнообразие героев, способностей и предметов; любая игра может отличаться от предыдущей, герои могут выполнять несколько ролей.",
+      "evidence_ids": [
+        "EVD-570-9a6e0530b766024f"
+      ],
+      "context": "Официальное описание продукта; версия игры неизвестна.",
+      "status": "PROVISIONAL"
+    },
+    {
+      "claim_id": "227254e5-78ad-5d34-8a5f-95d0d4b4c15f",
+      "app_id": 570,
+      "block": "gameplay",
+      "statement": "Dota 2 не ограничивает игрока в выборе стиля игры, все герои бесплатны, а основной контент доступен всем игрокам для соревновательного баланса.",
+      "evidence_ids": [
+        "EVD-570-a196cda31dc8d92c",
+        "EVD-570-f4c2772e7f53e3ba"
+      ],
+      "context": "Официальное описание продукта; версия игры неизвестна.",
+      "status": "PROVISIONAL"
+    },
+    {
+      "claim_id": "0203a799-4c53-52c7-99cd-a60f311ab379",
+      "app_id": 570,
+      "block": "gameplay",
+      "statement": "Dota 2 позволяет игрокам объединяться в группы, играть в кооперативном режиме против ботов, тренироваться в демо-режиме героя и использовать систему подбора матчей на основе поведения и навыков.",
+      "evidence_ids": [
+        "EVD-570-3090d01cff55757b",
+        "EVD-570-5b3e170f70f89f4d"
+      ],
+      "context": "Официальное описание продукта; версия игры неизвестна.",
+      "status": "PROVISIONAL"
+    },
+    {
+      "claim_id": "ae52aeca-b1af-5986-86bf-47b6915e3d6f",
+      "app_id": 570,
+      "block": "game_mechanics",
+      "statement": "Предметы можно продать рядом с магазином за 50% цены покупки; продажа приносит золото продавцу.",
+      "evidence_ids": [
+        "EXT-EVD-570-4a63eb1a8c902aac"
+      ],
+      "context": "Вторичный источник; версия игры неизвестна.",
+      "status": "PROVISIONAL"
+    },
+    {
+      "claim_id": "9a77d6af-286d-58ba-a64a-a5c5ceb8ff9f",
+      "app_id": 570,
+      "block": "game_elements",
+      "statement": "Сторона выигрывает матч, разрушив Ancient противника.",
+      "evidence_ids": [
+        "EXT-EVD-570-a7a2fcffaf8fe84b"
+      ],
+      "context": "Вторичный источник; версия игры неизвестна.",
+      "status": "PROVISIONAL"
+    }
+  ],
+  "annotations": [
+    {
+      "annotation_id": "98ce27d8-80f2-56a1-8d8f-03e35eb6a680",
+      "app_id": 570,
+      "entity_id": "GST-000035",
+      "context": "Dota 2; версия игры неизвестна; предоставленные свидетельства не содержат числового поля результата или правила оценки игрового результата.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Недостаточно свидетельств для подтверждения наличия сущности GST-000035; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "4bf6b892-3a40-5f17-82b3-2480d5f7f6ca",
+      "app_id": 570,
+      "entity_id": "GST-000023",
+      "context": "Dota 2; версия игры неизвестна; в свидетельствах упомянуты предметы и их продажа, но не описана конкретная операция использования предмета для достижения игровой цели.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [
+        "EVD-570-9a6e0530b766024f",
+        "EXT-EVD-570-4a63eb1a8c902aac"
+      ],
+      "criterion_decisions": {
+        "I01": "MET",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Критерий I02 не подтверждён; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "4ae0446c-21b5-5d43-9d96-235b38edf0b9",
+      "app_id": 570,
+      "entity_id": "GST-000028",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают выделенный объём средств для задачи или периода.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Нет данных о выделенном бюджете; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "d66c5c75-6a96-5322-a96a-5da25f6d98d2",
+      "app_id": 570,
+      "entity_id": "GST-000891",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат правила увеличения счёта за действие.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Правило начисления счёта за действие не документировано; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "f1fc5640-f96c-5758-b5a5-bac0ca59a8e0",
+      "app_id": 570,
+      "entity_id": "GST-001000",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают последовательное преобразование ресурсов.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Нет свидетельств последовательного преобразования ресурсов; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "d44c7e18-7177-5529-a099-286215f46e1c",
+      "app_id": 570,
+      "entity_id": "GST-001011",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают вложение средств ради будущего результата.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Нет данных о вложении ради будущей отдачи; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "e6c97a77-cc47-51fb-a96c-6e420e4f6494",
+      "app_id": 570,
+      "entity_id": "GST-000989",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают распределение общего ресурса между конкурирующими задачами.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "rationale": "Нет свидетельств направления средств на разные задачи; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "c2d065e4-086d-5c0d-957c-05958e187ac0",
+      "app_id": 570,
+      "entity_id": "GST-001175",
+      "context": "Dota 2; версия игры неизвестна; свидетельства описывают состязательный характер игры (сражения, победа путем разрушения Ancient), но не содержат явного указания на соревновательный режим или метрику сравнения.",
+      "claim_type": "AVAILABLE",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [
+        "EVD-570-9f4f03b2e27b8b8a",
+        "EXT-EVD-570-a7a2fcffaf8fe84b"
+      ],
+      "criterion_decisions": {
+        "I01": "MET",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Критерий I02 не подтверждён; presence=null. Для GI положительный результат требует AVAILABLE, но в данном случае недостаточно свидетельств для подтверждения соревновательной направленности.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "6bb0b009-c501-58a1-b306-e355985b9485",
+      "app_id": 570,
+      "entity_id": "GST-001147",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают возможностей долгосрочного планирования или факта разработки стратегии.",
+      "claim_type": "AVAILABLE",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "rationale": "Нет данных о долгосрочном планировании; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "76b0895e-0006-59de-978b-8af244a2bca9",
+      "app_id": 570,
+      "entity_id": "GST-001202",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают согласование условий экономических операций.",
+      "claim_type": "AVAILABLE",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "rationale": "Нет свидетельств согласования условий экономических операций; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "e06281a6-735c-590f-9142-fd7d227e3155",
+      "app_id": 570,
+      "entity_id": "GST-001363",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают последовательность взаимосвязанных производственных операций.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "rationale": "Нет данных о производственных цепочках; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "a09685d6-b865-554d-87ce-b02c9c93b29b",
+      "app_id": 570,
+      "entity_id": "GST-001361",
+      "context": "Dota 2; версия игры неизвестна; свидетельства описывают продажу предметов рядом с магазином, но не организованное пространство обмена с двумя сторонами и устойчивыми правилами.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "rationale": "Свидетельства о продаже предметов недостаточны для подтверждения организованного пространства экономического обмена; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "8169f5ed-43f6-5d33-9604-842b0a7a3087",
+      "app_id": 570,
+      "entity_id": "GST-000157",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают все четыре функции экономического контура.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Нет свидетельств полного экономического контура; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "34e13f56-728d-5f27-a097-a8cb0559fb2a",
+      "app_id": 570,
+      "entity_id": "GST-000175",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают координацию хозяйственных процессов управляемой единицы.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN",
+        "I03": "UNKNOWN"
+      },
+      "rationale": "Нет данных о системе координации хозяйственных процессов; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "d8b8eecc-301c-5f71-b9ec-9ec6ed8b70bc",
+      "app_id": 570,
+      "entity_id": "GST-000257",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат данных об изменении общего уровня цен во времени.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Нет данных о динамике общего уровня цен; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "9791ee0e-e3a3-5498-bd49-80b7067b5605",
+      "app_id": 570,
+      "entity_id": "GST-000379",
+      "context": "Dota 2; версия игры неизвестна; свидетельства описывают разнообразие героев и предметов, но не содержат явного описания точки выбора с различающимися последствиями.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Нет данных о точке выбора с различающимися последствиями; presence=null.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "e2a19531-19d8-5b23-b4a3-1791866a3506",
+      "app_id": 570,
+      "entity_id": "GST-000498",
+      "context": "Dota 2; версия игры неизвестна; свидетельства указывают на отсутствие ограничений в стиле игры и разнообразие героев/предметов, но не описывают организацию условий самостоятельного выбора в конкретной задаче.",
+      "claim_type": "AVAILABLE",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [
+        "EVD-570-9a6e0530b766024f",
+        "EVD-570-a196cda31dc8d92c"
+      ],
+      "criterion_decisions": {
+        "I01": "MET",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Критерий I02 не подтверждён конкретными свидетельствами; presence=null. Для PT положительный результат требует AVAILABLE, но в данном случае недостаточно свидетельств для подтверждения организации условий самостоятельного выбора.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "42c7a49a-dca0-56e8-a49e-d59f826654e8",
+      "app_id": 570,
+      "entity_id": "GST-000628",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат данных о переживаниях игроков.",
+      "claim_type": "DOCUMENTED",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Для PE presence всегда null; свидетельств переживаний нет.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "9c5f518d-dc23-5412-80ff-fa86ec2c4ff7",
+      "app_id": 570,
+      "entity_id": "GST-000774",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат технического описания генератора псевдослучайных значений.",
+      "claim_type": "TECHNICAL",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Для TS presence всегда null; технических свидетельств нет.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "annotation_id": "4b0c3564-0573-58fa-957d-f8731737cbf6",
+      "app_id": 570,
+      "entity_id": "GST-000875",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат технического описания автоматической регистрации характеристик игрового процесса.",
+      "claim_type": "TECHNICAL",
+      "presence": null,
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "evidence_ids": [],
+      "criterion_decisions": {
+        "I01": "UNKNOWN",
+        "I02": "UNKNOWN"
+      },
+      "rationale": "Для TS presence всегда null; технических свидетельств нет.",
+      "absence_basis": null,
+      "status": "REVIEW_REQUIRED"
+    }
+  ],
+  "criterion_decisions": [
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Ни в одном предоставленном свидетельстве не указано числовое поле, используемое для оценки результата участника, команды или попытки.",
+      "annotation_id": "98ce27d8-80f2-56a1-8d8f-03e35eb6a680",
+      "app_id": 570,
+      "entity_id": "GST-000035"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Правила связи числового поля с выполнением действий или итогом игры в свидетельствах не описаны.",
+      "annotation_id": "98ce27d8-80f2-56a1-8d8f-03e35eb6a680",
+      "app_id": 570,
+      "entity_id": "GST-000035"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "MET",
+      "evidence_ids": [
+        "EVD-570-9a6e0530b766024f",
+        "EXT-EVD-570-4a63eb1a8c902aac"
+      ],
+      "rationale": "Упоминается обилие предметов и возможность их продажи, что указывает на доступность объектов участнику.",
+      "annotation_id": "4bf6b892-3a40-5f17-82b3-2480d5f7f6ca",
+      "app_id": 570,
+      "entity_id": "GST-000023"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описана конкретная операция использования, расходования или применения предмета, влияющая на достижение игровой цели; продажа не является использованием средства для цели.",
+      "annotation_id": "4bf6b892-3a40-5f17-82b3-2480d5f7f6ca",
+      "app_id": 570,
+      "entity_id": "GST-000023"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не определён объём средств и контекст его выделения.",
+      "annotation_id": "4ae0446c-21b5-5d43-9d96-235b38edf0b9",
+      "app_id": 570,
+      "entity_id": "GST-000028"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описано соотношение расходов с выделенным объёмом по правилам игры.",
+      "annotation_id": "4ae0446c-21b5-5d43-9d96-235b38edf0b9",
+      "app_id": 570,
+      "entity_id": "GST-000028"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не определён триггер действия или достижения условия, связанного с действием.",
+      "annotation_id": "d66c5c75-6a96-5322-a96a-5da25f6d98d2",
+      "app_id": 570,
+      "entity_id": "GST-000891"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указано, что выполнение триггера увеличивает игровой счёт.",
+      "annotation_id": "d66c5c75-6a96-5322-a96a-5da25f6d98d2",
+      "app_id": 570,
+      "entity_id": "GST-000891"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описаны две отдельные операции преобразования ресурсов с входами и выходами.",
+      "annotation_id": "f1fc5640-f96c-5758-b5a5-bac0ca59a8e0",
+      "app_id": 570,
+      "entity_id": "GST-001000"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указано использование продукта одной операции как ресурса в другой.",
+      "annotation_id": "f1fc5640-f96c-5758-b5a5-bac0ca59a8e0",
+      "app_id": 570,
+      "entity_id": "GST-001000"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описаны затраты, условия и механизм будущей отдачи.",
+      "annotation_id": "d44c7e18-7177-5529-a099-286215f46e1c",
+      "app_id": 570,
+      "entity_id": "GST-001011"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не установлена игровая зависимость между вложением и ожидаемым результатом.",
+      "annotation_id": "d44c7e18-7177-5529-a099-286215f46e1c",
+      "app_id": 570,
+      "entity_id": "GST-001011"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указан общий учитываемый ресурс с ограничением доступного объёма или потока.",
+      "annotation_id": "e6c97a77-cc47-51fb-a96c-6e420e4f6494",
+      "app_id": 570,
+      "entity_id": "GST-000989"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описаны минимум две альтернативные задачи, использующие этот ресурс.",
+      "annotation_id": "e6c97a77-cc47-51fb-a96c-6e420e4f6494",
+      "app_id": 570,
+      "entity_id": "GST-000989"
+    },
+    {
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описано правило или решение о назначении объёма, доли либо приоритета задач.",
+      "annotation_id": "e6c97a77-cc47-51fb-a96c-6e420e4f6494",
+      "app_id": 570,
+      "entity_id": "GST-000989"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "MET",
+      "evidence_ids": [
+        "EXT-EVD-570-a7a2fcffaf8fe84b",
+        "EVD-570-9f4f03b2e27b8b8a"
+      ],
+      "rationale": "Указано, что сторона выигрывает матч, разрушив Ancient противника; это предполагает как минимум две стороны с сопоставимым результатом (победа/поражение).",
+      "annotation_id": "c2d065e4-086d-5c0d-957c-05958e187ac0",
+      "app_id": 570,
+      "entity_id": "GST-001175"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не приведено явного описания правил или действий, организованных вокруг соперничества за лучший сравнительный результат; наличие сражений и победы не равнозначно соревновательному взаимодействию с метрикой сравнения.",
+      "annotation_id": "c2d065e4-086d-5c0d-957c-05958e187ac0",
+      "app_id": 570,
+      "entity_id": "GST-001175"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указано, формулирует ли участник цель за пределами ближайшего тактического решения.",
+      "annotation_id": "6bb0b009-c501-58a1-b306-e355985b9485",
+      "app_id": 570,
+      "entity_id": "GST-001147"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описан план с связанными решениями и горизонтом.",
+      "annotation_id": "6bb0b009-c501-58a1-b306-e355985b9485",
+      "app_id": 570,
+      "entity_id": "GST-001147"
+    },
+    {
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не выражена связь решений через приоритеты, зависимости или распределение средств ради цели.",
+      "annotation_id": "6bb0b009-c501-58a1-b306-e355985b9485",
+      "app_id": 570,
+      "entity_id": "GST-001147"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указано наличие минимум двух сторон экономической операции с возможностью согласования.",
+      "annotation_id": "76b0895e-0006-59de-978b-8af244a2bca9",
+      "app_id": 570,
+      "entity_id": "GST-001202"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описана возможность согласования цены, объёма, срока или иного условия.",
+      "annotation_id": "76b0895e-0006-59de-978b-8af244a2bca9",
+      "app_id": 570,
+      "entity_id": "GST-001202"
+    },
+    {
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не приведён обмен предложениями или согласование условия.",
+      "annotation_id": "76b0895e-0006-59de-978b-8af244a2bca9",
+      "app_id": 570,
+      "entity_id": "GST-001202"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описаны две различные производственные стадии с входами и выходами.",
+      "annotation_id": "e06281a6-735c-590f-9142-fd7d227e3155",
+      "app_id": 570,
+      "entity_id": "GST-001363"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указана передача промежуточного продукта между стадиями.",
+      "annotation_id": "e06281a6-735c-590f-9142-fd7d227e3155",
+      "app_id": 570,
+      "entity_id": "GST-001363"
+    },
+    {
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описана целостная производственная конфигурация.",
+      "annotation_id": "e06281a6-735c-590f-9142-fd7d227e3155",
+      "app_id": 570,
+      "entity_id": "GST-001363"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не подтверждено наличие минимум двух сторон экономического обмена и предметов; продажа может быть односторонней операцией.",
+      "annotation_id": "a09685d6-b865-554d-87ce-b02c9c93b29b",
+      "app_id": 570,
+      "entity_id": "GST-001361"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описан организованный механизм заключения сделок с определёнными условиями обмена.",
+      "annotation_id": "a09685d6-b865-554d-87ce-b02c9c93b29b",
+      "app_id": 570,
+      "entity_id": "GST-001361"
+    },
+    {
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не подтверждена устойчивая конструкция обмена, а не единичная операция.",
+      "annotation_id": "a09685d6-b865-554d-87ce-b02c9c93b29b",
+      "app_id": 570,
+      "entity_id": "GST-001361"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не подтверждено наличие производства, распределения, обмена и потребления в одном контуре.",
+      "annotation_id": "8169f5ed-43f6-5d33-9604-842b0a7a3087",
+      "app_id": 570,
+      "entity_id": "GST-000157"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не установлены связи потоков ресурсов или экономических правил между процессами.",
+      "annotation_id": "8169f5ed-43f6-5d33-9604-842b0a7a3087",
+      "app_id": 570,
+      "entity_id": "GST-000157"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не выделена хозяйственная единица с управляемыми процессами.",
+      "annotation_id": "34e13f56-728d-5f27-a097-a8cb0559fb2a",
+      "app_id": 570,
+      "entity_id": "GST-000175"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описаны два различных хозяйственных процесса.",
+      "annotation_id": "34e13f56-728d-5f27-a097-a8cb0559fb2a",
+      "app_id": 570,
+      "entity_id": "GST-000175"
+    },
+    {
+      "criterion_id": "I03",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указаны правила координации процессов через общие ресурсы или ограничения.",
+      "annotation_id": "34e13f56-728d-5f27-a097-a8cb0559fb2a",
+      "app_id": 570,
+      "entity_id": "GST-000175"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не приведены сопоставимые наблюдения уровня цен или документированный показатель общего уровня цен минимум в двух моментах.",
+      "annotation_id": "d8b8eecc-301c-5f71-b9ec-9ec6ed8b70bc",
+      "app_id": 570,
+      "entity_id": "GST-000257"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указан рост агрегированного уровня цен за заданный интервал.",
+      "annotation_id": "d8b8eecc-301c-5f71-b9ec-9ec6ed8b70bc",
+      "app_id": 570,
+      "entity_id": "GST-000257"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указана конкретная точка решения с минимум двумя альтернативами.",
+      "annotation_id": "9791ee0e-e3a3-5498-bd49-80b7067b5605",
+      "app_id": 570,
+      "entity_id": "GST-000379"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не описано различие последствий альтернатив по установленному игровому параметру.",
+      "annotation_id": "9791ee0e-e3a3-5498-bd49-80b7067b5605",
+      "app_id": 570,
+      "entity_id": "GST-000379"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "MET",
+      "evidence_ids": [
+        "EVD-570-a196cda31dc8d92c",
+        "EVD-570-9a6e0530b766024f"
+      ],
+      "rationale": "Указано, что Dota не предоставляет ограничений на то, как играть, и позволяет выражать собственный стиль; это подтверждает доступный выбор в некоторой области.",
+      "annotation_id": "e2a19531-19d8-5b23-b4a3-1791866a3506",
+      "app_id": 570,
+      "entity_id": "GST-000498"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не приведено конкретного описания задачи, где участник определяет способ действия, а не только выполняет предписанную последовательность. Общая формулировка о стиле игры не позволяет однозначно подтвердить критерий.",
+      "annotation_id": "e2a19531-19d8-5b23-b4a3-1791866a3506",
+      "app_id": 570,
+      "entity_id": "GST-000498"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Нет данных об ощущении конкретного участника или выборки в контексте игры.",
+      "annotation_id": "42c7a49a-dca0-56e8-a49e-d59f826654e8",
+      "app_id": 570,
+      "entity_id": "GST-000628"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не измерялся конструкт субъективной результативности собственных действий.",
+      "annotation_id": "42c7a49a-dca0-56e8-a49e-d59f826654e8",
+      "app_id": 570,
+      "entity_id": "GST-000628"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указано использование алгоритмически формируемых псевдослучайных значений в реализации.",
+      "annotation_id": "9c5f518d-dc23-5412-80ff-fa86ec2c4ff7",
+      "app_id": 570,
+      "entity_id": "GST-000774"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не подтверждена привязка генерации к установленному компоненту или функции игры.",
+      "annotation_id": "9c5f518d-dc23-5412-80ff-fa86ec2c4ff7",
+      "app_id": 570,
+      "entity_id": "GST-000774"
+    },
+    {
+      "criterion_id": "I01",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не указано, что система автоматически фиксирует данные о событиях или состояниях игрового процесса.",
+      "annotation_id": "4b0c3564-0573-58fa-957d-f8731737cbf6",
+      "app_id": 570,
+      "entity_id": "GST-000875"
+    },
+    {
+      "criterion_id": "I02",
+      "decision": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Не подтверждена запись или передача данных в журнал, поток событий или хранилище.",
+      "annotation_id": "4b0c3564-0573-58fa-957d-f8731737cbf6",
+      "app_id": 570,
+      "entity_id": "GST-000875"
+    }
+  ]
+}

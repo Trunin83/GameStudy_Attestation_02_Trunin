@@ -1,0 +1,9 @@
+﻿check,passed
+expected_count,True
+unique_ids,True
+exact_id_set,True
+within_pilot,True
+canonical_definition,True
+canonical_class,True
+all_classes,True
+draft_status,True

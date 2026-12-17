@@ -1,0 +1,256 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "profile_id": {
+      "type": "string"
+    },
+    "source_file": {
+      "type": "string"
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "review_status": {
+      "const": "PENDING_HUMAN_REVIEW"
+    },
+    "title": {
+      "type": "string"
+    },
+    "discipline_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "program": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "goal": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "credits": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "total_hours": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "study_forms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "form": {
+            "type": "string"
+          },
+          "semester": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "lecture_hours": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "practice_hours": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "self_study_hours": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "consultation_hours": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "exam_hours": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "locator": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "form",
+          "semester",
+          "lecture_hours",
+          "practice_hours",
+          "self_study_hours",
+          "consultation_hours",
+          "exam_hours",
+          "locator"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "competencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "indicator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "outcomes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "locator": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "indicator",
+          "outcomes",
+          "locator"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "topic_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "content_summary": {
+            "type": "string"
+          },
+          "indicator_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "activities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "locator": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "topic_id",
+          "title",
+          "content_summary",
+          "indicator_codes",
+          "activities",
+          "locator"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "properties": {
+        "current": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "final": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "locator": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "current",
+        "final",
+        "locator"
+      ],
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "profile_id",
+    "source_file",
+    "source_sha256",
+    "review_status",
+    "title",
+    "discipline_code",
+    "program",
+    "year",
+    "goal",
+    "credits",
+    "total_hours",
+    "study_forms",
+    "competencies",
+    "topics",
+    "assessment",
+    "notes"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

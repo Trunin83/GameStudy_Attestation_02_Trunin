@@ -1,0 +1,581 @@
+{
+  "annotations": [
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; предоставленные свидетельства не содержат числового поля результата или правила оценки игрового результата.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Ни в одном предоставленном свидетельстве не указано числовое поле, используемое для оценки результата участника, команды или попытки."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Правила связи числового поля с выполнением действий или итогом игры в свидетельствах не описаны."
+        }
+      ],
+      "entity_id": "GST-000035",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Недостаточно свидетельств для подтверждения наличия сущности GST-000035; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; в свидетельствах упомянуты предметы и их продажа, но не описана конкретная операция использования предмета для достижения игровой цели.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-570-9a6e0530b766024f",
+            "EXT-EVD-570-4a63eb1a8c902aac"
+          ],
+          "rationale": "Упоминается обилие предметов и возможность их продажи, что указывает на доступность объектов участнику."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описана конкретная операция использования, расходования или применения предмета, влияющая на достижение игровой цели; продажа не является использованием средства для цели."
+        }
+      ],
+      "entity_id": "GST-000023",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Критерий I02 не подтверждён; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают выделенный объём средств для задачи или периода.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не определён объём средств и контекст его выделения."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описано соотношение расходов с выделенным объёмом по правилам игры."
+        }
+      ],
+      "entity_id": "GST-000028",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет данных о выделенном бюджете; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат правила увеличения счёта за действие.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не определён триггер действия или достижения условия, связанного с действием."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указано, что выполнение триггера увеличивает игровой счёт."
+        }
+      ],
+      "entity_id": "GST-000891",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Правило начисления счёта за действие не документировано; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают последовательное преобразование ресурсов.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описаны две отдельные операции преобразования ресурсов с входами и выходами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указано использование продукта одной операции как ресурса в другой."
+        }
+      ],
+      "entity_id": "GST-001000",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет свидетельств последовательного преобразования ресурсов; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают вложение средств ради будущего результата.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описаны затраты, условия и механизм будущей отдачи."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не установлена игровая зависимость между вложением и ожидаемым результатом."
+        }
+      ],
+      "entity_id": "GST-001011",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет данных о вложении ради будущей отдачи; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают распределение общего ресурса между конкурирующими задачами.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указан общий учитываемый ресурс с ограничением доступного объёма или потока."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описаны минимум две альтернативные задачи, использующие этот ресурс."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описано правило или решение о назначении объёма, доли либо приоритета задач."
+        }
+      ],
+      "entity_id": "GST-000989",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет свидетельств направления средств на разные задачи; presence=null."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Dota 2; версия игры неизвестна; свидетельства описывают состязательный характер игры (сражения, победа путем разрушения Ancient), но не содержат явного указания на соревновательный режим или метрику сравнения.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-570-a7a2fcffaf8fe84b",
+            "EVD-570-9f4f03b2e27b8b8a"
+          ],
+          "rationale": "Указано, что сторона выигрывает матч, разрушив Ancient противника; это предполагает как минимум две стороны с сопоставимым результатом (победа/поражение)."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не приведено явного описания правил или действий, организованных вокруг соперничества за лучший сравнительный результат; наличие сражений и победы не равнозначно соревновательному взаимодействию с метрикой сравнения."
+        }
+      ],
+      "entity_id": "GST-001175",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Критерий I02 не подтверждён; presence=null. Для GI положительный результат требует AVAILABLE, но в данном случае недостаточно свидетельств для подтверждения соревновательной направленности."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают возможностей долгосрочного планирования или факта разработки стратегии.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указано, формулирует ли участник цель за пределами ближайшего тактического решения."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описан план с связанными решениями и горизонтом."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не выражена связь решений через приоритеты, зависимости или распределение средств ради цели."
+        }
+      ],
+      "entity_id": "GST-001147",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет данных о долгосрочном планировании; presence=null."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают согласование условий экономических операций.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указано наличие минимум двух сторон экономической операции с возможностью согласования."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описана возможность согласования цены, объёма, срока или иного условия."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не приведён обмен предложениями или согласование условия."
+        }
+      ],
+      "entity_id": "GST-001202",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет свидетельств согласования условий экономических операций; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают последовательность взаимосвязанных производственных операций.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описаны две различные производственные стадии с входами и выходами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указана передача промежуточного продукта между стадиями."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описана целостная производственная конфигурация."
+        }
+      ],
+      "entity_id": "GST-001363",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет данных о производственных цепочках; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства описывают продажу предметов рядом с магазином, но не организованное пространство обмена с двумя сторонами и устойчивыми правилами.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждено наличие минимум двух сторон экономического обмена и предметов; продажа может быть односторонней операцией."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описан организованный механизм заключения сделок с определёнными условиями обмена."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждена устойчивая конструкция обмена, а не единичная операция."
+        }
+      ],
+      "entity_id": "GST-001361",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельства о продаже предметов недостаточны для подтверждения организованного пространства экономического обмена; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают все четыре функции экономического контура.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждено наличие производства, распределения, обмена и потребления в одном контуре."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не установлены связи потоков ресурсов или экономических правил между процессами."
+        }
+      ],
+      "entity_id": "GST-000157",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет свидетельств полного экономического контура; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не описывают координацию хозяйственных процессов управляемой единицы.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не выделена хозяйственная единица с управляемыми процессами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описаны два различных хозяйственных процесса."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указаны правила координации процессов через общие ресурсы или ограничения."
+        }
+      ],
+      "entity_id": "GST-000175",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет данных о системе координации хозяйственных процессов; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат данных об изменении общего уровня цен во времени.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не приведены сопоставимые наблюдения уровня цен или документированный показатель общего уровня цен минимум в двух моментах."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указан рост агрегированного уровня цен за заданный интервал."
+        }
+      ],
+      "entity_id": "GST-000257",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет данных о динамике общего уровня цен; presence=null."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства описывают разнообразие героев и предметов, но не содержат явного описания точки выбора с различающимися последствиями.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указана конкретная точка решения с минимум двумя альтернативами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описано различие последствий альтернатив по установленному игровому параметру."
+        }
+      ],
+      "entity_id": "GST-000379",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Нет данных о точке выбора с различающимися последствиями; presence=null."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Dota 2; версия игры неизвестна; свидетельства указывают на отсутствие ограничений в стиле игры и разнообразие героев/предметов, но не описывают организацию условий самостоятельного выбора в конкретной задаче.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-570-a196cda31dc8d92c",
+            "EVD-570-9a6e0530b766024f"
+          ],
+          "rationale": "Указано, что Dota не предоставляет ограничений на то, как играть, и позволяет выражать собственный стиль; это подтверждает доступный выбор в некоторой области."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не приведено конкретного описания задачи, где участник определяет способ действия, а не только выполняет предписанную последовательность. Общая формулировка о стиле игры не позволяет однозначно подтвердить критерий."
+        }
+      ],
+      "entity_id": "GST-000498",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Критерий I02 не подтверждён конкретными свидетельствами; presence=null. Для PT положительный результат требует AVAILABLE, но в данном случае недостаточно свидетельств для подтверждения организации условий самостоятельного выбора."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат данных о переживаниях игроков.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных об ощущении конкретного участника или выборки в контексте игры."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не измерялся конструкт субъективной результативности собственных действий."
+        }
+      ],
+      "entity_id": "GST-000628",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Для PE presence всегда null; свидетельств переживаний нет."
+    },
+    {
+      "claim_type": "TECHNICAL",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат технического описания генератора псевдослучайных значений.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указано использование алгоритмически формируемых псевдослучайных значений в реализации."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждена привязка генерации к установленному компоненту или функции игры."
+        }
+      ],
+      "entity_id": "GST-000774",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Для TS presence всегда null; технических свидетельств нет."
+    },
+    {
+      "claim_type": "TECHNICAL",
+      "context": "Dota 2; версия игры неизвестна; свидетельства не содержат технического описания автоматической регистрации характеристик игрового процесса.",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не указано, что система автоматически фиксирует данные о событиях или состояниях игрового процесса."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждена запись или передача данных в журнал, поток событий или хранилище."
+        }
+      ],
+      "entity_id": "GST-000875",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Для TS presence всегда null; технических свидетельств нет."
+    }
+  ],
+  "claims": [
+    {
+      "block": "gameplay",
+      "context": "Официальное описание продукта; версия игры неизвестна.",
+      "evidence_ids": [
+        "EVD-570-9f4f03b2e27b8b8a"
+      ],
+      "statement": "Dota 2 — многопользовательская игра, в которой ежедневно миллионы игроков сражаются, выбирая одного из более чем ста героев."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание продукта; версия игры неизвестна.",
+      "evidence_ids": [
+        "EVD-570-9a6e0530b766024f"
+      ],
+      "statement": "Dota 2 предлагает разнообразие героев, способностей и предметов; любая игра может отличаться от предыдущей, герои могут выполнять несколько ролей."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание продукта; версия игры неизвестна.",
+      "evidence_ids": [
+        "EVD-570-a196cda31dc8d92c",
+        "EVD-570-f4c2772e7f53e3ba"
+      ],
+      "statement": "Dota 2 не ограничивает игрока в выборе стиля игры, все герои бесплатны, а основной контент доступен всем игрокам для соревновательного баланса."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание продукта; версия игры неизвестна.",
+      "evidence_ids": [
+        "EVD-570-3090d01cff55757b",
+        "EVD-570-5b3e170f70f89f4d"
+      ],
+      "statement": "Dota 2 позволяет игрокам объединяться в группы, играть в кооперативном режиме против ботов, тренироваться в демо-режиме героя и использовать систему подбора матчей на основе поведения и навыков."
+    },
+    {
+      "block": "game_mechanics",
+      "context": "Вторичный источник; версия игры неизвестна.",
+      "evidence_ids": [
+        "EXT-EVD-570-4a63eb1a8c902aac"
+      ],
+      "statement": "Предметы можно продать рядом с магазином за 50% цены покупки; продажа приносит золото продавцу."
+    },
+    {
+      "block": "game_elements",
+      "context": "Вторичный источник; версия игры неизвестна.",
+      "evidence_ids": [
+        "EXT-EVD-570-a7a2fcffaf8fe84b"
+      ],
+      "statement": "Сторона выигрывает матч, разрушив Ancient противника."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "cache_hit_tokens": 0,
+  "cache_information_available": true,
+  "cache_miss_tokens": 18692,
+  "completion_tokens": 9204,
+  "estimated_cost_rub": 1.6652399999999998,
+  "estimated_cost_usd": 0.016652399999999998,
+  "prompt_tokens": 18692,
+  "total_tokens": 27896
+}

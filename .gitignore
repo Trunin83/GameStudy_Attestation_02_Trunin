@@ -1,0 +1,32 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+**/secrets/
+**/credentials/
+*.pem
+*.key
+*.pfx
+*.p12
+# Runtime state and local caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+cache/
+.cache/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+# IDE and local operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Temporary archives
+*.zip
+*.tmp

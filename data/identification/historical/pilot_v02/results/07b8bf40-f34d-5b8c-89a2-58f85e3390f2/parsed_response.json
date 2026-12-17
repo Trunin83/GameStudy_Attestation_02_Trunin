@@ -1,0 +1,544 @@
+{
+  "annotations": [
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "В свидетельствах не описано числовое поле результата участника, команды или попытки."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правила, связывающего числовое значение с выполнением действий или итогом игры."
+        }
+      ],
+      "entity_id": "GST-000035",
+      "evidence_ids": [
+        "EVD-394360-30007e1ff2ed9cf4",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Описание упоминает стратегические способности и цели, но не подтверждают числовой показатель результата с оценочной функцией."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-30007e1ff2ed9cf4"
+          ],
+          "rationale": "Описано строительство индустриальной мощи и дипломатического альянса, то есть доступные участнику средства."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-30007e1ff2ed9cf4"
+          ],
+          "rationale": "Индустриальная мощь и альянс используются для ведения войны против идеологических противников — конкретная операция применения для игровой цели."
+        }
+      ],
+      "entity_id": "GST-000023",
+      "evidence_ids": [
+        "EVD-394360-30007e1ff2ed9cf4"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Средства (индустриальная мощь, дипломатический альянс) и их применение для ведения войны документированы. Интенсивность не калибрована."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не определены объём средств и контекст его выделения."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правила соотнесения расходов с выделенным объёмом."
+        }
+      ],
+      "entity_id": "GST-000028",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Свидетельствует только о строительстве индустриальной мощи; выделенного лимита расходов не описано."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Триггер действия, увеличивающий счёт, не определён."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Правило приращения игрового счёта не документировано."
+        }
+      ],
+      "entity_id": "GST-000891",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Описание решений и альтернативных исторических путей не содержит правила начисления счёта за действие."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описаны две отдельные операции преобразования с определёнными входами и выходами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет указания, что продукт одной операции используется как ресурс следующей."
+        }
+      ],
+      "entity_id": "GST-001000",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Упоминаются исследование способов производства, инструкции фабрикам и производство военными фабриками, но последовательная цепочка преобразования ресурсов не установлена."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описаны правила направления средств на создание будущей отдачи."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет установленной игровой зависимости между вложением и будущим результатом, отличной от немедленного потребления."
+        }
+      ],
+      "entity_id": "GST-001011",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Строительство индустриальной мощи может быть вложением, но свидетельства не описывают затраты и будущую отдачу как правило."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описан общий учитываемый ресурс с ограничением объёма."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет минимум двух альтернативных задач, конкурирующих за один ресурс."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правила назначения объёма, доли или приоритета задач."
+        }
+      ],
+      "entity_id": "GST-000989",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Упоминаются шаблоны дивизий, исследование и политические цели, но конкуренция за общий ограниченный ресурс не документирована."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждено минимум двух участников с сопоставимыми результатами по общей метрике."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Правила или действия не организованы вокруг соперничества за лучший результат в предоставленных текстах."
+        }
+      ],
+      "entity_id": "GST-001175",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Описана война против идеологических противников как игровой процесс, но это не доказывает состязательный режим с сопоставлением результатов участников."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждено, что участник формулирует цель за пределами ближайшего тактического решения."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не предоставлен артефакт плана с горизонтом."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет записи связанных решений или распределения средств ради цели."
+        }
+      ],
+      "entity_id": "GST-001147",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Для OBS01 допускается только AVAILABLE, но наличие возможностей долгосрочного планирования не документировано достаточно для критериев."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описаны две стороны экономической операции."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описана возможность согласования цены, объёма, срока или иного условия."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет обмена предложениями или согласования условия."
+        }
+      ],
+      "entity_id": "GST-001202",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Дипломатический альянс упомянут, но правила переговорного режима по экономическим условиям не документированы."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описаны минимум две производственные стадии с определёнными входами и выходами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет передачи промежуточного продукта между стадиями."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Целостный производственный маршрут не установлен."
+        }
+      ],
+      "entity_id": "GST-001363",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Исследование, инструкции фабрикам и производство упомянуты, но конфигурация взаимосвязанных производственных стадий не подтверждена."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждены предметы обмена и минимум две стороны."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет организованного механизма сделок с условиями обмена."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Устойчивая конструкция обмена не установлена."
+        }
+      ],
+      "entity_id": "GST-001361",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Импорт потребляет гражданскую промышленность (вторичный источник), но организованная торговая площадка с правилами сделок не документирована."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждены все четыре функции (производство, распределение, обмен, потребление) в едином контуре."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Связи потоков ресурсов между процессами не установлены."
+        }
+      ],
+      "entity_id": "GST-000157",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Производство военными фабриками и импорт гражданской промышленностью описаны, но распределение и потребление в едином контуре не документированы."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание и вторичные источники; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не выделена хозяйственная единица с управляемыми процессами."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не подтверждены минимум два различных хозяйственных процесса."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Координация процессов через общие ресурсы или взаимозависимые решения не описана."
+        }
+      ],
+      "entity_id": "GST-000175",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Инструкции фабрикам и производство оборудования упомянуты, но система координации хозяйственных процессов как единицы не установлена."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет сопоставимых наблюдений общего уровня цен в двух моментах."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Рост агрегированного уровня цен за интервал не установлен."
+        }
+      ],
+      "entity_id": "GST-000257",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Данных об уровне цен и его изменении во времени нет."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-276dd6eaeed49bff"
+          ],
+          "rationale": "Указано, что альтернативные исторические пути открываются почти от каждого решения — от малых до крупных, что предполагает не менее двух альтернатив в точке выбора."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-276dd6eaeed49bff"
+          ],
+          "rationale": "Различаются малые решения (куда направить атаку) и крупные (восстановление демократий или монархий), что даёт различающиеся траектории/содержание."
+        }
+      ],
+      "entity_id": "GST-000379",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Альтернативы и различающиеся последствия решений документированы в официальном описании."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-276dd6eaeed49bff"
+          ],
+          "rationale": "Указано, что почти каждое решение открывает альтернативные пути, то есть доступный выбор."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-394360-276dd6eaeed49bff",
+            "EVD-394360-5cea2637ab55969d"
+          ],
+          "rationale": "Игрок сам выбирает, куда направить атаку, восстанавливать ли демократии или монархии, как проектировать шаблоны дивизий и ставить задачи фабрикам — способ действия определяется участником."
+        }
+      ],
+      "entity_id": "GST-000498",
+      "evidence_ids": [
+        "EVD-394360-276dd6eaeed49bff",
+        "EVD-394360-5cea2637ab55969d"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Условия самостоятельного выбора документированы."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о конкретном участнике или выборке и контексте переживания."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет измерения субъективной результативности собственных действий."
+        }
+      ],
+      "entity_id": "GST-000628",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Пилот: для PE presence всегда null. Измерений переживания нет."
+    },
+    {
+      "claim_type": "TECHNICAL",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет технического описания применения PRNG или вызова генератора."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Генерация не привязана к установленному компоненту игры."
+        }
+      ],
+      "entity_id": "GST-000774",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Пилот: для TS presence всегда null. Технических свидетельств нет."
+    },
+    {
+      "claim_type": "TECHNICAL",
+      "context": "Hearts of Iron IV, официальное описание; версия неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет технической схемы или журнала автоматической регистрации."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о записи событий в журнал или хранилище."
+        }
+      ],
+      "entity_id": "GST-000875",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Пилот: для TS presence всегда null. Технических свидетельств нет."
+    }
+  ],
+  "claims": []
+}

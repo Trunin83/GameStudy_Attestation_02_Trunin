@@ -1,0 +1,704 @@
+{
+  "annotations": [
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "В свидетельствах нет числового поля результата участника, команды или попытки."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правила, связывающего числовое поле с выполнением действий, задач или итогом игры."
+        }
+      ],
+      "entity_id": "GST-000035",
+      "evidence_ids": [
+        "EVD-413150-909c3976ab7f56a5",
+        "EVD-413150-f99a9dc2fbfa6efd"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Критерии не подтверждены: упоминания прогресса и навыков не являются числовым показателем результата с установленным правилом оценки."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта и вторичный источник; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-413150-8d4e4538beb39800",
+            "EXT-EVD-413150-22e3fb54e1510b14"
+          ],
+          "rationale": "Описаны получаемые и используемые объекты: инструменты, машины, медная руда и медные слитки."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-413150-22e3fb54e1510b14",
+            "EXT-EVD-413150-6508a71b4701d241"
+          ],
+          "rationale": "Документирована конкретная операция применения: печь преобразует руду в слитки, а слитки используются в крафте оборудования и улучшении инструментов."
+        }
+      ],
+      "entity_id": "GST-000023",
+      "evidence_ids": [
+        "EXT-EVD-413150-22e3fb54e1510b14",
+        "EXT-EVD-413150-6508a71b4701d241",
+        "EVD-413150-8d4e4538beb39800"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Документированы доступные средства и конкретные способы их применения для игровых целей."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не определён выделенный объём средств и контекст его выделения на задачу или период."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правила соотнесения расходов или обязательств с выделенным объёмом."
+        }
+      ],
+      "entity_id": "GST-000028",
+      "evidence_ids": [
+        "EVD-413150-f99a9dc2fbfa6efd",
+        "EVD-413150-381e0558e8dec762"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Упоминание монет и опция масштабирования прибыли не описывают выделенный лимит средств."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не определён триггер действия, который по правилу увеличивает игровой счёт."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правила начисления, увеличивающего счёт за действие."
+        }
+      ],
+      "entity_id": "GST-000891",
+      "evidence_ids": [
+        "EVD-413150-909c3976ab7f56a5",
+        "EVD-413150-f99a9dc2fbfa6efd"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Прогресс навыков и масштабирование прибыли не описаны как правило начисления очков за действие."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-413150-22e3fb54e1510b14",
+            "EXT-EVD-413150-6508a71b4701d241"
+          ],
+          "rationale": "Описаны две отдельные операции: руда → медные слитки и медные слитки → оборудование (например, бочки) или улучшенные инструменты."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-413150-22e3fb54e1510b14",
+            "EXT-EVD-413150-6508a71b4701d241"
+          ],
+          "rationale": "Медные слитки, продукт первой операции, прямо указаны как ингредиент второй операции."
+        }
+      ],
+      "entity_id": "GST-001000",
+      "evidence_ids": [
+        "EXT-EVD-413150-22e3fb54e1510b14",
+        "EXT-EVD-413150-6508a71b4701d241"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Документирована последовательная цепочка преобразования с передачей промежуточного ресурса."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта и вторичный источник; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-413150-8d4e4538beb39800",
+            "EXT-EVD-413150-6508a71b4701d241"
+          ],
+          "rationale": "Документировано создание машин и улучшение инструментов, то есть вложение в производственные возможности."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-413150-22e3fb54e1510b14",
+            "EXT-EVD-413150-6508a71b4701d241"
+          ],
+          "rationale": "Прослеживается зависимость: руда плавится в слитки, слитки идут на крафт оборудования, например бочек, что создаёт будущую производственную возможность."
+        }
+      ],
+      "entity_id": "GST-001011",
+      "evidence_ids": [
+        "EXT-EVD-413150-6508a71b4701d241",
+        "EVD-413150-8d4e4538beb39800"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Есть документированная связь затрат ресурсов на оборудование с последующей производственной отдачей."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не установлен общий учитываемый ресурс с ограничением доступного объёма или потока."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не показаны минимум две альтернативные задачи, конкурирующие за один ресурс."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правила или решения о назначении объёма, доли либо приоритета задач."
+        }
+      ],
+      "entity_id": "GST-000989",
+      "evidence_ids": [
+        "EVD-413150-8d4e4538beb39800",
+        "EVD-413150-f99a9dc2fbfa6efd"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Совместное использование ресурсов в мультиплеере не описывает механизм распределения ограниченного объёма между задачами."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не установлены минимум два участника или стороны с сопоставимыми результатами по общей конкурентной метрике."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Правила описывают совместную работу, а не организацию вокруг соперничества за лучший результат."
+        }
+      ],
+      "entity_id": "GST-001175",
+      "evidence_ids": [
+        "EVD-413150-f99a9dc2fbfa6efd"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Для GI положительный результат допустим только при AVAILABLE; здесь соперничество не подтверждено, поэтому null."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет артефакта или записи, где участник формулирует цель за пределами ближайшего тактического решения."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет плана со связанными решениями и заданным горизонтом."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет выражения связи решений через приоритеты, зависимости или распределение средств."
+        }
+      ],
+      "entity_id": "GST-001147",
+      "evidence_ids": [
+        "EVD-413150-909c3976ab7f56a5",
+        "EVD-413150-8d4e4538beb39800"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Документированные возможности развития фермы не подтверждают факт разработки долгосрочной стратегии участником."
+    },
+    {
+      "claim_type": "AVAILABLE",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не установлены две стороны экономической операции с согласуемыми условиями."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о возможности согласовывать цену, объём, срок или иное условие."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет обмена предложениями или согласования условия."
+        }
+      ],
+      "entity_id": "GST-001202",
+      "evidence_ids": [
+        "EVD-413150-f99a9dc2fbfa6efd"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Совместное использование ресурсов не описывает переговорный механизм изменения условий экономической операции."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Вторичные источники; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-413150-22e3fb54e1510b14",
+            "EXT-EVD-413150-6508a71b4701d241"
+          ],
+          "rationale": "Выделены две различные производственные стадии: плавка руды в слитки и крафт из слитков."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-413150-6508a71b4701d241"
+          ],
+          "rationale": "Медные слитки как промежуточный продукт передаются в следующую стадию — крафт оборудования."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "MET",
+          "evidence_ids": [
+            "EXT-EVD-413150-22e3fb54e1510b14",
+            "EXT-EVD-413150-6508a71b4701d241"
+          ],
+          "rationale": "Стадии связаны общей цепочкой руда → слитки → оборудование, а не являются произвольными независимыми действиями."
+        }
+      ],
+      "entity_id": "GST-001363",
+      "evidence_ids": [
+        "EXT-EVD-413150-22e3fb54e1510b14",
+        "EXT-EVD-413150-6508a71b4701d241"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Документирована целостная производственная конфигурация из связанных стадий."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не установлены предметы экономического обмена и минимум две стороны сделки."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не описан организованный механизм заключения сделок с определёнными условиями обмена."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных об устойчивой конструкции обмена, а не единичной передаче."
+        }
+      ],
+      "entity_id": "GST-001361",
+      "evidence_ids": [
+        "EVD-413150-10835ff2dceb1f6b",
+        "EVD-413150-f99a9dc2fbfa6efd"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Упоминания JojaMart и Joja Corporation не описывают организованную торговую площадку с правилами сделок."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта и вторичный источник; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Подтверждены отдельные процессы, но не все четыре функции (производство, распределение, обмен, потребление) в одном контуре."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Не установлены связи потоков ресурсов или экономических правил между всеми четырьмя процессами."
+        }
+      ],
+      "entity_id": "GST-000157",
+      "evidence_ids": [
+        "EVD-413150-8d4e4538beb39800",
+        "EXT-EVD-413150-22e3fb54e1510b14",
+        "EVD-413150-10835ff2dceb1f6b"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Частичное покрытие: производство и переработка описаны, но полный экономический контур из четырёх функций не подтверждён."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта и вторичный источник; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Ферма как хозяйственная единица не описана с явно управляемыми процессами и координацией."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-413150-8d4e4538beb39800",
+            "EXT-EVD-413150-22e3fb54e1510b14"
+          ],
+          "rationale": "Описаны разные процессы: выращивание, разведение животных, создание машин и плавка руды."
+        },
+        {
+          "criterion_id": "I03",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет правила координации процессов через общие ресурсы, ограничения или взаимозависимые решения."
+        }
+      ],
+      "entity_id": "GST-000175",
+      "evidence_ids": [
+        "EVD-413150-8d4e4538beb39800",
+        "EXT-EVD-413150-22e3fb54e1510b14"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Есть несколько процессов, но не подтверждена система их координации на уровне хозяйственной единицы."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет сопоставимых наблюдений уровня цен или документированного показателя общего уровня цен минимум в двух моментах."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о росте агрегированного уровня цен за заданный интервал."
+        }
+      ],
+      "entity_id": "GST-000257",
+      "evidence_ids": [
+        "EVD-413150-f99a9dc2fbfa6efd"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Опция масштабирования прибыли с продажи продукции не является временным рядом общего уровня цен."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-413150-10835ff2dceb1f6b"
+          ],
+          "rationale": "В одной точке выбора доступны альтернативы: восстановить общественный центр или присоединиться к Joja Corporation."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-413150-10835ff2dceb1f6b",
+            "EVD-413150-bff76e765521bfc8"
+          ],
+          "rationale": "Альтернативы описаны как разные маршруты восстановления долины, то есть предполагают различающуюся траекторию."
+        }
+      ],
+      "entity_id": "GST-000379",
+      "evidence_ids": [
+        "EVD-413150-10835ff2dceb1f6b",
+        "EVD-413150-bff76e765521bfc8"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Документированы альтернативы в одной точке решения и различие их последствий по траектории."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-413150-10835ff2dceb1f6b",
+            "EVD-413150-8d4e4538beb39800"
+          ],
+          "rationale": "Игроку доступен выбор маршрута восстановления долины и заявлены варианты обустройства фермы."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "MET",
+          "evidence_ids": [
+            "EVD-413150-10835ff2dceb1f6b"
+          ],
+          "rationale": "Выбор между ремонтом общественного центра и присоединением к Joja Corporation предоставляет участнику определить способ действия, а не предписанную последовательность."
+        }
+      ],
+      "entity_id": "GST-000498",
+      "evidence_ids": [
+        "EVD-413150-10835ff2dceb1f6b",
+        "EVD-413150-8d4e4538beb39800"
+      ],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": 1,
+      "rationale": "Организация условий самостоятельного выбора документирована."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Пилот OBS01; официальное описание продукта",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет данных о переживании конкретного участника или выборки."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет измерения субъективной результативности собственных действий."
+        }
+      ],
+      "entity_id": "GST-000628",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Для PE в пилоте presence всегда null; маркетинговое описание не является измерением переживания."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Пилот OBS01; официальное описание продукта",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет технического описания применения PRNG или вызова генератора."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет привязки генерации к установленному компоненту или версии реализации."
+        }
+      ],
+      "entity_id": "GST-000774",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Для TS в пилоте presence всегда null; поведение не подтверждает техническую реализацию."
+    },
+    {
+      "claim_type": "DOCUMENTED",
+      "context": "Пилот OBS01; официальное описание продукта",
+      "criterion_decisions": [
+        {
+          "criterion_id": "I01",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет технического описания автоматической регистрации событий игрового процесса."
+        },
+        {
+          "criterion_id": "I02",
+          "decision": "UNKNOWN",
+          "evidence_ids": [],
+          "rationale": "Нет проверяемых данных журнала или потока событий с привязкой к реализации."
+        }
+      ],
+      "entity_id": "GST-000875",
+      "evidence_ids": [],
+      "intensity": null,
+      "observation_mode": "OBS01",
+      "presence": null,
+      "rationale": "Для TS в пилоте presence всегда null; отображение показателей не является регистрацией."
+    }
+  ],
+  "claims": [
+    {
+      "block": "game_concept",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-413150-381e0558e8dec762"
+      ],
+      "statement": "Stardew Valley описывается как открытая деревенская RPG, где игрок наследует ферму и должен превратить заросшие поля в процветающий дом."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-413150-8d4e4538beb39800"
+      ],
+      "statement": "Заявлены возможности разводить животных, выращивать урожай, закладывать сад, создавать машины и строить ферму."
+    },
+    {
+      "block": "gameplay",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-413150-f99a9dc2fbfa6efd"
+      ],
+      "statement": "Заявлен онлайн-режим совместной игры: 1–7 игроков могут вместе строить ферму, делиться ресурсами и улучшать сообщество."
+    },
+    {
+      "block": "game_mechanics",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-413150-909c3976ab7f56a5"
+      ],
+      "statement": "Заявлены навыки в 5 областях (фермерство, добыча, бой, рыбалка, собирательство) и прогресс от новичка к мастеру-фермеру."
+    },
+    {
+      "block": "game_elements",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-413150-90c463f46c4b7028",
+        "EVD-413150-e585c62d25626c14"
+      ],
+      "statement": "Описаны 12 доступных бакалавров и бакалаврш для ухаживания, брака и совместной жизни на ферме."
+    },
+    {
+      "block": "game_interactions",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-413150-2a8170a5d441ccfb",
+        "EVD-413150-92a4e972095b3b3d"
+      ],
+      "statement": "Заявлены более 30 уникальных персонажей с расписанием, днями рождения, мини-катсценами и репликами; с ними можно дружить и получать их секреты."
+    },
+    {
+      "block": "game_elements",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-413150-92a4e972095b3b3d",
+        "EVD-413150-b8f37cb7d264a011"
+      ],
+      "statement": "Заявлены сезонные фестивали, включая луау, лабиринт с привидениями и пир зимней звезды."
+    },
+    {
+      "block": "game_mechanics",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-413150-10835ff2dceb1f6b",
+        "EVD-413150-bff76e765521bfc8"
+      ],
+      "statement": "Заявлена альтернатива в восстановлении долины: ремонт старого общественного центра либо сотрудничество с Joja Corporation."
+    },
+    {
+      "block": "game_elements",
+      "context": "Официальное описание продукта; версия игры неизвестна",
+      "evidence_ids": [
+        "EVD-413150-aa2b704b3b769747",
+        "EVD-413150-1c82e362b2c37a54"
+      ],
+      "statement": "Заявлены рецепты готовки и крафта (более 100), дающие предметы, а некоторые блюда — временные усиления навыков, скорости или боевых качеств."
+    },
+    {
+      "block": "game_elements",
+      "context": "Вторичный пересказ; предварительная проверка источника; версия игры неизвестна",
+      "evidence_ids": [
+        "EXT-EVD-413150-22e3fb54e1510b14"
+      ],
+      "statement": "Вторичный источник описывает плавильную печь, преобразующую медную руду в медные слитки, используемые в крафте."
+    },
+    {
+      "block": "game_mechanics",
+      "context": "Вторичный пересказ; предварительная проверка источника; версия игры неизвестна",
+      "evidence_ids": [
+        "EXT-EVD-413150-6508a71b4701d241"
+      ],
+      "statement": "Вторичный источник описывает использование медных слитков как ингредиента для крафта оборудования, включая бочки, и для улучшения инструментов."
+    }
+  ]
+}

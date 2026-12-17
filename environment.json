@@ -1,0 +1,22 @@
+{
+  "python": "3.12.10",
+  "direct_dependencies": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.15.0",
+    "matplotlib": "3.11.2",
+    "pyarrow": "26.0.1",
+    "notebook": null,
+    "ipython": "8.23.0",
+    "ipykernel": "6.29.4",
+    "ipywidgets": null,
+    "openai": "2.44.0",
+    "python-dotenv": "1.2.2",
+    "pydantic": "2.13.4",
+    "requests": "2.34.2",
+    "nbformat": null
+  }
+}
